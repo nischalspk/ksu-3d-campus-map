@@ -1,0 +1,25 @@
+{
+  "name": "Kentucky State University",
+  "anchor": { "lat": 38.2010, "lon": -84.8567, "note": "Center of the main KSU building cluster (between Chandler, Kentucky and Hathaway Halls). Moved 2026-12-10 from the OSM campus centroid (38.1979, -84.8538), which fell in open ground. 1 Blender unit = 1 m, Z up, measured from here." },
+  "campus_bbox": { "west": -84.8624, "south": 38.1905, "east": -84.8456, "north": 38.2048, "note": "OSM boundary of KSU, about 1.5 km square" },
+  "bbox": { "west": -84.885, "south": 38.180, "east": -84.831, "north": 38.216, "note": "Sized for the horizon: campus + Kentucky River + downtown Frankfort and the State Capitol, about 4.7 x 4 km" },
+  "test_bbox": { "west": -84.8607, "south": 38.1979, "east": -84.8527, "north": 38.2042, "note": "Small first block (~700 m) around the anchor, to prove each stage before growing" },
+  "inner_zone_radius_m": 900,
+  "cameras": {
+    "_note": "Positions in local meters from the anchor; z is relative to the anchor ground (z0 = 235 m). 'target' is where the camera looks. Every stage renders from these, so comparisons line up.",
+    "hero":     { "location": [1500, -650, 520], "target": [-700, 120, -40], "lens_mm": 32,
+                  "note": "High oblique from the east-southeast: campus on its ridge in front, the river loop and downtown Frankfort behind" },
+    "hero_south": { "location": [-250, -2300, 560], "target": [-250, 350, -30], "lens_mm": 35, "fstop": 5.6,
+                  "note": "From the south looking north: the photo's sun (az 109) comes from the right, so shadows read; campus ridge in front of the river valley" },
+    "campus":   { "location": [420, -560, 230], "target": [-80, 120, -10], "lens_mm": 40,
+                  "note": "Closer oblique from the south-southeast over the main quad" },
+    "atwood":   { "location": [45, 15, 55], "target": [-42, 102, 6], "lens_mm": 35, "fstop": 8,
+                  "note": "Atwood Agricultural Research Facility close-up from the southeast (flat wing + shingled roof)" },
+    "hunter":   { "location": [-185, 80, 48], "target": [-88, 150, 5], "lens_mm": 35, "fstop": 8,
+                  "note": "Ann J. Hunter Hall close-up from the southwest (flat roof, lower annex)" },
+    "capitol":  { "location": [-1290, -1930, 70], "target": [-1637, -1585, -25], "lens_mm": 50,
+                  "note": "Kentucky State Capitol and its dome from the southeast, for checking landmarks" },
+    "topdown":  { "location": [0, 0, 2600], "target": [0, 0, 0], "ortho_scale": 2200,
+                  "note": "Straight down over the anchor, orthographic, covers the inner zone with margin" }
+  }
+}

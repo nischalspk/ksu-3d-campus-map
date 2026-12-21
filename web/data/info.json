@@ -1,0 +1,1529 @@
+{
+ "source": "Kentucky State University official campus map, map.kysu.edu (collected 2026-12-12)",
+ "categories": [
+  "Academics",
+  "Administrative Offices",
+  "Athletics",
+  "Campus Landmarks",
+  "Agriculture / Land Grant",
+  "Construction",
+  "Greek Monuments",
+  "Residential Housing",
+  "Walking Trails"
+ ],
+ "cards": [
+  {
+   "name": "Alpha Kappa Alpha Sorority, Inc.",
+   "cats": [
+    "Greek Monuments"
+   ],
+   "text": [
+    "Alpha Kappa Alpha Sorority, Incorporated\n- Chapter Name: Beta Zeta\n- Founder’s Day: January 15, 1908\n- Charter Day: February 25, 1933\n- Chapter Status: Active\n- Motto: By Culture and By Merit"
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    42.9,
+    58.4
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012804"
+  },
+  {
+   "name": "Alpha Phi Alpha Fraternity, Inc.",
+   "cats": [
+    "Greek Monuments"
+   ],
+   "text": [
+    "Alpha Phi Alpha Fraternity, Incorporated\n- Chapter Name: Beta Mu\n- Founder’s Day: December 04, 1906\n- Charter Day: April 28, 1932\n- Chapter Status: Active\n- Motto: First of All, Servants of All, We Shall Transcend All"
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    41.3,
+    62.9
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012808"
+  },
+  {
+   "name": "Alumni Stadium Complex",
+   "cats": [
+    "Athletics",
+    "Campus Landmarks"
+   ],
+   "text": [
+    "The centerpiece of Field Sports at Kentucky State University is the Athletics Complex on south campus. Completed in 1978, the complex consists of a football stadium, office & training center, baseball field, running track, tennis courts, practice fields and large parking lots for the hundreds of attendees for athletic functions.  Later upgrades would take place culminating in the 2020 addition of a branded turf field and new seating in the football stadium."
+   ],
+   "place": "alumni-stadium",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012950"
+  },
+  {
+   "name": "Alumni Stadium Field House",
+   "cats": [
+    "Administrative Offices",
+    "Athletics"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    385.0,
+    -931.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012901",
+   "z": -10.0
+  },
+  {
+   "name": "Ann Jackson Heartwell Hunter Hall",
+   "cats": [
+    "Academics",
+    "Agriculture / Land Grant"
+   ],
+   "text": [
+    "In 1933, President Atwood himself recruited Ann Jackson Heartwell Hunter to Kentucky State University to serve as the new Dean of Women on campus.  She would hold this title until 1942, when she left the university to serve in the Red Cross during World War II.",
+    "In 1947, she returned to campus and served the University as the Dean of Students until her retirement in 1965.  In honor of her long service and in gratitude for her countless hours to the students of Kentucky State University, on October 23, 1964, Hunter Hall was officially dedicated.",
+    "The residence hall housed 102 female students and offered additional auxiliary services.  The first two floors of the building were renovated to classroom, laboratory and office space to supplement the growing need on campus and opened in 2023. The top two floors are in the initial phase of their renovation to become housing for graduate students attend Kentucky State University."
+   ],
+   "place": "ann-j-hunter-hall",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012864"
+  },
+  {
+   "name": "Aquaculture Classroom",
+   "cats": [
+    "Academics",
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    182.0,
+    -1022.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!s/Aquaculture Classroom",
+   "z": -11.5
+  },
+  {
+   "name": "Aquaculture Count/Sorting Building",
+   "cats": [
+    "Academics",
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Aquaculture Count/Sorting Building"
+  },
+  {
+   "name": "Aquaculture Pole Barn",
+   "cats": [
+    "Academics",
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    148.3,
+    -997.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!s/Aquaculture Pole Barn",
+   "z": -12.0
+  },
+  {
+   "name": "Aquaculture Production & Technology Lab",
+   "cats": [
+    "Academics",
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    191.0,
+    -693.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!s/Aquaculture Production & Technology Lab",
+   "z": -15.0
+  },
+  {
+   "name": "Aquaculture Production Lab Water Reservoir",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Aquaculture Production Lab Water Reservoir"
+  },
+  {
+   "name": "Aquaculture Research Facility",
+   "cats": [
+    "Academics",
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    45.0,
+    -962.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1010598"
+  },
+  {
+   "name": "Aquaculture Water Reservoir",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Aquaculture Water Reservoir"
+  },
+  {
+   "name": "Baseball Field",
+   "cats": [
+    "Athletics"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    259.0,
+    -995.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012907"
+  },
+  {
+   "name": "Bert Thomas Combs Hall",
+   "cats": [
+    "Residential Housing"
+   ],
+   "text": [
+    "On October 23, 1964, Kentucky State University dedicated two new residence halls, one for female students and one for male students.",
+    "In honor of the fiftieth Governor of the Commonwealth of Kentucky, Bert Thomas Combs, the facility bears his name.  The four story structure houses 108 students with additional auxiliary facilities.  Located next to McCullin Hall and the Atwood Amphitheater where students are often found studying or socializing.  After serving as Governor, Combs served as a United States Circuit Judge.",
+    "Combs hall was taken offline in 2023 and reopened following a full internal renovation that included new windows, floors, ceilings, furnishing and more in February 2025. The University was blessed to have Governor Combs widow in attendance at the reopening ceremony.",
+    "The residence hall is KSU's 365 facilities for students that need housing year round."
+   ],
+   "place": "bert-combs-hall",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012909"
+  },
+  {
+   "name": "Betty A. White Health Center",
+   "cats": [
+    "Academics"
+   ],
+   "text": [
+    "Following World War II, a building from Camp Breckinridge was transferred to Kentucky State University to serve as an infirmary complex for students.",
+    "In 1971, the infirmary was replaced with a 44, 151 square foot structure purposely built for the service of the medical needs of students at the time.  Named in honor of a longtime Kentucky State University housemother and practical nurse, Betty “Ma” A. White was a fundamental part of campus until her retirement in 1935.",
+    "She lived in Sylva Cottage, which was torn down to make room for the construction of Bradford Hall.  The Betty White Health Center had a medical laboratory, dental office, consultation rooms, physical therapy room, x-ray room, offices, lounge area, apartment for a live in nurse and a twelve bed infirmary.",
+    "Today, the building houses the University's nursing program, classrooms, simulation labs, and offices."
+   ],
+   "place": "betty-white-health-center",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012872"
+  },
+  {
+   "name": "Campus Entrance",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    -287.9,
+    -210.8
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1013083",
+   "z": -4.2
+  },
+  {
+   "name": "Campus Police Station",
+   "cats": [
+    "Administrative Offices"
+   ],
+   "text": [
+    "Shown on the official KSU campus map at the north end of the William H. Exum Center."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    -291.0,
+    -72.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152",
+   "z": 2.0
+  },
+  {
+   "name": "Campus Pumping Station",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Campus Pumping Station"
+  },
+  {
+   "name": "Campus Trail",
+   "cats": [
+    "Walking Trails"
+   ],
+   "text": [
+    "From the end of the Thorobred Trail in front of the Exum Center all the way to the Aquaculture Research Facility, enjoy a relaxing walk on the campus trail. It is 1.86 miles from one end to the other through the heart of campus."
+   ],
+   "place": null,
+   "near": "william-exum-center",
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/983860"
+  },
+  {
+   "name": "Carl McClellan Hill Student Center",
+   "cats": [
+    "Administrative Offices"
+   ],
+   "text": [
+    "Named in honor of Kentucky State University’s tenth president, the Carl McClellan Hill Student Center was built to meet the recreational and organizational needs of the Thorobreds.",
+    "Opened in 1971, the building originally housed a four-lane bowling alley, pool, offices, bookstore, grill, meeting rooms, ballroom, banquet room and theatre area. In 1984, an addition was added to the building to replace the E.E. Underwood Refectory and is called the Underwood Cafeteria.",
+    "Another major renovation took place in 2003.  Today, the building houses a state of the art game room, the Winner’s Circle Spirit Shop, the main campus dining facilities, student government offices, offices of student affairs, a banquet-ballroom that occupies the entirety of the fourth floor, and many other student services."
+   ],
+   "place": "carl-m-hill-student-center-underwood-cafeteria",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012911"
+  },
+  {
+   "name": "Cattle Research Field",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012795"
+  },
+  {
+   "name": "Center for Sustainability of Farms & Families",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [
+    "The Center for Sustainability of Farms and Families supports new economic opportunities for limited-resource farmers through demonstration projects and grants funded through support from the Kentucky Agricultural Development Board and the state’s tobacco settlement funds.",
+    "This granting program impacts the production and sales of Kentucky-grown farm products and offers funding for educational ventures. Over 1,100 grant proposals have been reviewed with 520 projects funded totaling $1.9 million to Kentucky producers.",
+    "Additionally, a farmer education grant is offered to producers in Kentucky who want to learn more about a specific subject through workshops, conferences and/or printed materials. Applicants for education may receive up to $500 to pay for registration, lodging and, in some cases, travel. Kentucky State University’s Small-Scale Farm Grant gives priority to four specific areas (up to $5,000): food insecurity, organic agriculture, aquaculture, and value-added processing."
+   ],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1010632"
+  },
+  {
+   "name": "Chandler Hall Construction Zone",
+   "cats": [
+    "Construction"
+   ],
+   "text": [],
+   "place": null,
+   "near": "m-chandler-hall",
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1010666"
+  },
+  {
+   "name": "Cooperative Extension Building",
+   "cats": [
+    "Academics",
+    "Administrative Offices",
+    "Agriculture / Land Grant"
+   ],
+   "text": [
+    "Serving as the primary office building for the Kentucky State University state-level extension staff, the Cooperative Extension Building is located next to the expansive Exum Center off of the campus’s main entrance.",
+    "The building has a large conference room, a demonstration kitchen, and a state of the art geographic information system (GIS).  The building also has a fully HD studio that is utilized by the KSU Land Grant Program to promote the Extension and Research initiatives.",
+    "The building was completed in 1993 and brought staff and faculty back into the same location. Since its completion, the program has grown extensively now housing staff and faculty in nearly half of the academic buildings on campus."
+   ],
+   "place": "cooperative-extension-building",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012874"
+  },
+  {
+   "name": "Crosswalk Tunnel",
+   "cats": [
+    "Walking Trails"
+   ],
+   "text": [
+    "Opened in 1952, the Crosswalk Tunnel has provided a safe path for generations of Thorobreds across Main Street.",
+    "Usage sharply declined with the opening of the state of the art Mary Sias Pedestrian Walkway in 2019 which included an elevator for students and community members to use crossing the four lane road day and night."
+   ],
+   "place": null,
+   "near": "carl-m-hill-student-center-underwood-cafeteria",
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012914"
+  },
+  {
+   "name": "David H. Bradford Hall",
+   "cats": [
+    "Academics"
+   ],
+   "text": [
+    "Completed in 1965, Bradford Hall provided the largest facility on campus and the city of Frankfort a dedicated 1,000 seat auditorium for concerts, plays and lectures.  Named in honor of Dr. David H. Bradford, formerly the head of the Department of History & Political Science, the Registrar, and Dean of Instruction.",
+    "His service to the university would last over 33 years.  The facility received a needed renovation in 1989 and the 90,000 square feet facility houses the Department of Business, Economics, and Music, including serving as the house for most university convocations.",
+    "In 2024, Bradford Hall received new floors and other interior refurbishment to enhance the classroom learning spaces."
+   ],
+   "place": "david-h-bradford-hall",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012875"
+  },
+  {
+   "name": "Delta Sigma Theta Sorority, Inc.",
+   "cats": [
+    "Greek Monuments"
+   ],
+   "text": [
+    "Delta Sigma Theta Sorority, Incorporated\n- Chapter Name: Alpha Pi\n- Founder’s Day: January 13, 1913\n- Charter Day: April 30, 1934\n- Chapter Status: Inactive\n- Motto: Intelligence is the Torch of Wisdom"
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    37.1,
+    65.3
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012811"
+  },
+  {
+   "name": "Downtown Annex",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [
+    "On April 20, 1882, President Chester A. Arthur authorized $100,000 to build the Federal Building in Frankfort, KY.  When construction was completed in 1887 until 1965, the building housed a customs office, courtrooms, a post office and additional federal agencies.",
+    "In 1965, the Paul Sawyier Library took over the building and it was placed on the National Register of Historic Places in 1974.",
+    "In 2009, the building became the Kentucky State University Downtown Annex and $1,000,000 was allocated to upgrade the exterior of the building.  The building is located next to the Kentucky River, the new Paul Sawyier Library and overlooks the Franklin County Courthouse."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    -1973.9,
+    -397.9
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012915"
+  },
+  {
+   "name": "Edgar Enoch Hume Hall",
+   "cats": [
+    "Administrative Offices"
+   ],
+   "text": [
+    "With the continued growth of Kentucky State University, a permanent stone building was requested to house a dedicated library, additional classrooms, the President’s Office and a large assembly hall. Utilizing stone quarried from the University’s own campus, Hume Hall was completed in 1909.",
+    "Its namesake, Dr. Edgar Enoch Hume was a legislator that was instrumental in the founding of what is now Kentucky State University.  Throughout his life, he provided financial and political assistance including serving on the board of trustees (what is now the Board of Regents) for 17 years.",
+    "From 1964 to 1969, the library and 500 seat auditorium were removed.",
+    "In 1981, following the construction of the new Academic Services Building, the Cooperative Extension program was housed in Hume Hall.",
+    "A parking lot encircled the building for a time but now has been restored to green space and sidewalks.  The last major renovation took place in 1986 following a fire that destroyed the interior of the building in 1983.",
+    "Today, the President’s Office has returned to Hume Hall along with other administrative departments continuing the building’s tradition of excellence."
+   ],
+   "place": "hume-hall",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012919"
+  },
+  {
+   "name": "Entomology Research Plots",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Entomology Research Plots"
+  },
+  {
+   "name": "Entrance Gate",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [
+    "The entrance booth on University Drive, shown as Entrance Gate on the official KSU campus map."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    -240.8,
+    -119.9
+   ],
+   "url": "https://map.kysu.edu/?id=2152",
+   "z": -7.0
+  },
+  {
+   "name": "Farm Administrative Offices",
+   "cats": [
+    "Administrative Offices",
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012916"
+  },
+  {
+   "name": "Farm Repair Shop and Barn",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Farm Repair Shop and Barn"
+  },
+  {
+   "name": "Fish Hatchery Building",
+   "cats": [
+    "Academics",
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    102.0,
+    -1030.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!s/Fish Hatchery Building",
+   "z": -16.0
+  },
+  {
+   "name": "Floating Aquaculture Raceways",
+   "cats": [
+    "Academics",
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Floating Aquaculture Raceways"
+  },
+  {
+   "name": "Football Field Complex",
+   "cats": [
+    "Athletics"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    301.0,
+    -822.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012917"
+  },
+  {
+   "name": "Football Practice Fields",
+   "cats": [
+    "Athletics"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    604.5,
+    -1050.6
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012918"
+  },
+  {
+   "name": "Francis Marion Wood Welcome Center and Alumni House",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [
+    "The Kentucky State University Alumni House has been a place of gatherings and support since its groundbreaking in 1960.",
+    "President Atwood presided over the ceremony along with Mrs. Gertrude Lively who was the President of the National Alumni Association at the time.",
+    "A major renovation took place in 1988 with the assistance of Dr. Henry Cheaney and Ida M. Ross.  Further upgrades took place in 2019 and the house is utilized weekly for alumni and campus community functions.",
+    "The Alumni House is named and designated the Francis Marion Wood Welcome Center and Alumni House by an act of the Kentucky Legislature and signed into law by the Governor in 2018."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    246.8,
+    109.3
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012902",
+   "z": 9.0
+  },
+  {
+   "name": "Gas Pump Station",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [
+    "The fuel pumps in the maintenance yard beside the Cooperative Extension Building."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    -154.2,
+    23.8
+   ],
+   "url": "https://map.kysu.edu/?id=2152"
+  },
+  {
+   "name": "George Washington Carver Hall",
+   "cats": [
+    "Academics"
+   ],
+   "text": [
+    "In 1952, George Washington Carver Hall was opened as a dedicated classroom building to help with the overcrowding in Jackson Hall and Old Hathaway Hall.",
+    "As part of the dedication, King Farouk of Egypt sent Kentucky State University’s biology department a mounted and catalogued collection of 900 rare butterflies, moths and other insects.  The collection still adorns the walls of Carver Hall to this day.",
+    "In 1968, after the demolishment of Old Hathaway Hall, the annex was built in its place.  Students studying Chemistry, Biology, Nursing and other Sciences continue to utilize the historic building and are greeted at the entrance with the words “Enter to Learn, Go Out to Serve.”"
+   ],
+   "place": "carver-hall",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012792"
+  },
+  {
+   "name": "George Washington Carver Hall Annex",
+   "cats": [
+    "Academics"
+   ],
+   "text": [
+    "In 1952, George Washington Carver Hall was opened as a dedicated classroom building to help with the overcrowding in Jackson Hall and Old Hathaway Hall.",
+    "As part of the dedication, King Farouk of Egypt sent Kentucky State University’s biology department a mounted and catalogued collection of 900 rare butterflies, moths and other insects.  The collection still adorns the walls of Carver Hall to this day.",
+    "In 1968, after the demolishment of Old Hathaway Hall, the annex was built in its place.  Students studying Chemistry, Biology, Nursing and other Sciences continue to utilize the historic building and are greeted at the entrance with the words “Enter to Learn, Go Out to Serve.”"
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    -11.1,
+    181.9
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012873",
+   "z": 6.0
+  },
+  {
+   "name": "Goat Barn",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Goat Barn"
+  },
+  {
+   "name": "Grain Silo",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Grain Silo"
+  },
+  {
+   "name": "Green House Complex",
+   "cats": [
+    "Academics",
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1010601"
+  },
+  {
+   "name": "Hay Barn",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Hay Barn"
+  },
+  {
+   "name": "Henry Ellis Cheaney Brick Plaza",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [
+    "The Dr. Henry Ellis Cheaney Brick Plaza was dedicated in October 2013 and is named in honor of one of Kentucky State University’s most dedicated graduates.",
+    "A proud member of the Class of 1936 and World War II Navy veteran, Dr. Cheaney would return to campus following the war until his retirement in 1982.  The plaza is central to campus and houses the Kentucky State University, Commonwealth of Kentucky and United States of America Flags."
+   ],
+   "place": "cheaney-plaza",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012823"
+  },
+  {
+   "name": "High Tunnel Research Complex",
+   "cats": [
+    "Academics",
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    393.0,
+    -283.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!s/High Tunnel Research Complex",
+   "z": -21.0
+  },
+  {
+   "name": "Hillcrest (President's House)",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [
+    "The Kentucky State University President's House."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    531.0,
+    -566.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152",
+   "z": -9.0
+  },
+  {
+   "name": "Historic Spring House",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [
+    "Located on the Southside of campus, the Kentucky State University historic Springhouse still bubbles daily with hundreds of gallons of fresh water from the limestone aquafer beneath the surface.  This springhouse provided freshwater for all of campus and the neighboring communities until municipal water replaced its critical service."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    502.6,
+    -495.6
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012829",
+   "z": -25.0
+  },
+  {
+   "name": "Hoop Barn",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Hoop Barn"
+  },
+  {
+   "name": "Iota Phi Theta Fraternity, Inc.",
+   "cats": [
+    "Greek Monuments"
+   ],
+   "text": [
+    "Iota Phi Theta Fraternity, Incorporated\n- Chapter Name: Alpha Omicron\n- Founder’s Day: September 19, 1963\n- Charter Day: March 31, 1981\n- Chapter Status: Inactive (Returning Fall 2025)\n- Motto: Building a Tradition, Not Resting Upon One!"
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    32.4,
+    64.5
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012813"
+  },
+  {
+   "name": "James A. Jordan Utility Building",
+   "cats": [
+    "Administrative Offices"
+   ],
+   "text": [
+    "Shown on the official KSU campus map north of the Robert H. Jordan Warehouse."
+   ],
+   "place": "james-a-jordan-utility-building",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152"
+  },
+  {
+   "name": "James L. McCullin Hall",
+   "cats": [
+    "Residential Housing"
+   ],
+   "text": [
+    "On July 3, 1943, Lt. James L. McCullin, while serving in the 99th Pursuit Squadron was shot down and killed over Sicily, Italy.  Lt. McCullin was born in St. Louis, Missouri and graduated from Kentucky State University in 1942.",
+    "While a student, James played on the football team for four years, the basketball team for two years, and was a member of Alpha Phi Alpha Fraternity.",
+    "McCullin Hall was named in Lt. McCullin’s honor and has housed thousands of Kentucky State University’s students since its completion.",
+    "In 2024, a new roof was placed onto the McCullin Hall and each room in the residence hall is a suite style room for our students."
+   ],
+   "place": "james-l-mccullin-hall",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012920"
+  },
+  {
+   "name": "James Shelton Hathaway Hall",
+   "cats": [
+    "Academics"
+   ],
+   "text": [
+    "One of the early buildings on campus, the Old Trades Building served as a classroom and skills training facility at Kentucky State.  A tower included a bell to chime when it was time to change classes, meals, or to gather for chapel.  The building was rededicated Hathaway Hall in honor of Kentucky State University’s second president, James Shelton Hathaway.",
+    "Located in the building was the first power plant to provide lighting around campus.  The building would evolve over the decades of its service and following a fire on May 7, 1967, it would be torn down to make room for the annex to be added to Carver Hall.",
+    "What is now Hathaway Hall was the first building in the Commonwealth of Kentucky to receive an Institute Honor from the American Institute of Architects.  It was designed on the hill overlooking East Main Street in Frankfort and became the largest academic building on campus.",
+    "Hathaway Hall received a renovation in 2008 and continues to serve as the largest academic building on campus."
+   ],
+   "place": "j-s-hathaway-hall",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012878"
+  },
+  {
+   "name": "John Henry Jackson Hall",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [
+    "Located on the highest point on campus, Jackson Hall faces the rising sun and overlooks Frankfort, KY.",
+    "Named Recitation Hall when the building was first constructed in 1887, it was renamed in honor of the first president of Kentucky State University John H. Jackson.  The building has had major renovations throughout its historic lifespan.",
+    "Originally housing all classrooms and office space, along with a chapel and later an assembly area that became a basketball court in 1919 until 1930.",
+    "Jackson Hall was placed on the National Register of Historic Places in 1973.",
+    "Today, Jackson Hall serves as classroom space and houses the Center of Excellence for the Study of Kentucky African American History.  Students can see from its rooftop the original 40 acres that made campus in 1886 and nearly all the 1,100 acres that makes up modern Kentucky State University.",
+    "By action of the Kentucky Legislature and signed by the Governor into law, Jackson Hall became the Kentucky Museum of African American History in 2018."
+   ],
+   "place": "jackson-hall",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012828"
+  },
+  {
+   "name": "Julian M. Carroll Academic Services Building (ASB)",
+   "cats": [
+    "Academics",
+    "Administrative Offices"
+   ],
+   "text": [
+    "Located on the top of the hill overlooking East Main Street, the imposing new structure completed in 1981 drew the attention of every driver passing by.",
+    "Named in honor of Julian M. Carroll, the 54th Governor of Kentucky, serves as the largest location of administrative office space, including IT, enrollment, the registrar, bursar, financial aid, veterans’ affairs, Upward Bound, Capitol Projects, Human Resources, and many more.",
+    "Originally, more classrooms were located in the facility prior to more academic spaces being built, including dedicated training spaces for public service employees.",
+    "The facility is commonly referred to as ASB on campus."
+   ],
+   "place": "julian-m-carroll-academic-services-building",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012881"
+  },
+  {
+   "name": "Kappa Alpha Psi Fraternity, Inc.",
+   "cats": [
+    "Greek Monuments"
+   ],
+   "text": [
+    "Kappa Alpha Psi Fraternity, Incorporated\n- Chapter Name: Alpha Upsilon\n- Founder’s Day: January 05, 1911\n- Charter Day: March 1, 1935\n- Chapter Status: Active\n- Motto: Achievement in every field of human endeavor"
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    29.3,
+    60.8
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012809"
+  },
+  {
+   "name": "Kentucky Hall",
+   "cats": [
+    "Residential Housing"
+   ],
+   "text": [
+    "After a deadly fire destroyed Ladies Hall in 1926, Kentucky Hall was built on the same location for the continued purpose of housing undergraduate women attending Kentucky State University.",
+    "President Atwood oversaw the construction and when it opened, it could house 212 female residents as well as a full dining facility and laundry for the campus.",
+    "In 1976, Kentucky Hall completed an extensive renovation and it continues to serve as a residence hall today.  Generations of Thorobreds have studied and rested under the large covered porch that still adorns the building.",
+    "Kentucky Hall remains an all female residence hall to this day."
+   ],
+   "place": "kentucky-hall",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012941"
+  },
+  {
+   "name": "Kidding Shed",
+   "cats": [
+    "Academics",
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Kidding Shed"
+  },
+  {
+   "name": "KSU Research Farm",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1010602"
+  },
+  {
+   "name": "LexArts Horse Sculpture",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    215.9,
+    -141.6
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012830"
+  },
+  {
+   "name": "Mary Evans Sias Pedestrian Walkway",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [
+    "On Thursday, March 7, 2019, Kentucky State University dedicated the Mary Evans Sias Bridge formally connecting the north and south side of campus with a physical structure over East Main Street.",
+    "The bridge is named in honor of the University’s second female president, Dr. Mary Sias who served from 2004 to 2014.  Dr. Sias petitioned the Kentucky Legislature for the funds to build the expansive project.  The bridge connects the Carl M. Hill Student Center to Hathaway Hall and includes a covered elevator.  The bridge replaced a tunnel under East Main Street that did not include a sloped ramp for those in need of one to access the tunnel."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    129.9,
+    -80.8
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012826",
+   "z": 0.6
+  },
+  {
+   "name": "Mary Smith Clock Tower",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [
+    "The Mary Smith Clock Tower is named after Kentucky State University’s 14th and first female president (1991-1998).  President Smith was instrumental in founding the Center of Excellence for the Study of Kentucky African Americans (CESKAA) and overseeing the building of the William Exum Center, the Cooperative Extension Building and renovations of Hume Hall.",
+    "The clock tower rings each hour continuing the long tradition at KSU with past bells located in Jackson Hall, Hathaway Hall (Old Trades Building) and Hume Hall.  The Mary Smith Clock Tower resides in front of Blazer Library and can be heard throughout North campus."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    -50.1,
+    196.4
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012827"
+  },
+  {
+   "name": "Maryland Ave. Warehouse Complex",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Maryland Ave. Warehouse Complex"
+  },
+  {
+   "name": "Mildred Lucille Watkins Chandler Hall",
+   "cats": [
+    "Residential Housing"
+   ],
+   "text": [
+    "In 1939, Chandler Hall officially opened as a women’s residence hall at Kentucky State University.  Named in honor of Mildred Chandler, the wife of Kentucky’s 44th and 49th Governor Albert “Happy” Chandler, Sr., the residence hall still operates as a female only facility.",
+    "Chandler Hall at the time of its opening, provided a large room on the third floor with a dozen beds to serve as the campus infirmary.  Until 1942, sick students would need to be treated on campus or taken to the segregated ward at the Lexington Hospital.",
+    "In February of 2025, Chandler Hall was taken offline for a complete interior renovation."
+   ],
+   "place": "m-chandler-hall",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012942"
+  },
+  {
+   "name": "Motor Pool",
+   "cats": [],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    339.5,
+    84.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!s/Motor Pool"
+  },
+  {
+   "name": "MPU Docking Station",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/MPU Docking Station"
+  },
+  {
+   "name": "Nutrition Labratory",
+   "cats": [
+    "Academics",
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    166.5,
+    -974.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!s/Nutrition Labratory",
+   "z": -12.0
+  },
+  {
+   "name": "Omega Psi Phi Fraternity, Inc.",
+   "cats": [
+    "Greek Monuments"
+   ],
+   "text": [
+    "Omega Psi Phi Fraternity, Incorporated\n- Chapter Name: Psi Psi\n- Founder’s Day: November 17, 1911\n- Charter Day: April 1, 1934\n- Chapter Status: Active\n- Motto: Friendship is Essential to the Soul"
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    29.3,
+    56.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012807"
+  },
+  {
+   "name": "Organic Barn",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Organic Barn"
+  },
+  {
+   "name": "Organic Shed",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Organic Shed"
+  },
+  {
+   "name": "Paul Garrett Blazer Library",
+   "cats": [
+    "Academics"
+   ],
+   "text": [
+    "Named in honor of Paul Garrett Blazer, Sr. of Ashland, Kentucky, the founder of the first scholarship program at Kentucky State University, Blazer Library provides ample study, meeting, and academic space for the students and faculty of KSU.",
+    "The original library was housed in Hume Hall but was massively expanded by Blazer’s initial capacity. A major addition was added in 1968 and a complete renovation occurred in 1988.",
+    "Today, the library receives annual additions of literature as well as historical archives for the University.",
+    "The Seal of Kentucky State University faces Carver Hall and the addition of the Mary Smith Clock Tower welcomes all visitors to its front doors.",
+    "The interior renovation of Blazer will be completed in time for the return of students in the Fall of 2025."
+   ],
+   "place": "paul-g-blazer-library",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012885"
+  },
+  {
+   "name": "Paul W. L. Jones Field House",
+   "cats": [
+    "Athletics"
+   ],
+   "text": [
+    "The original “Field House” was built in 1941 by young men through the National Youth Administration.",
+    "In 1971, Jones Fieldhouse opened and it offered 3,041 sq. ft. of floor space and accommodated locker rooms, a shower room, offices, training area, and a equipment storage room.",
+    "Named in honor of Paul William Lawrence Jones, a dedicated coach and dean of KSU. Coach Jones was a 1898 graduate of KSU (then called State Normal School for Colored Persons) and later professor, Academic Dean and coach at Kentucky State.  He started some of the first football, baseball and track teams at Kentucky State and was called the “Father of Athletics” at Kentucky State."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    120.5,
+    -325.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1013099",
+   "z": -20.0
+  },
+  {
+   "name": "Paw Paw Research Field",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Paw Paw Research Field"
+  },
+  {
+   "name": "Paw Paw Research Field Exp.",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Paw Paw Research Field Exp."
+  },
+  {
+   "name": "Phi Beta Sigma Fraternity, Inc.",
+   "cats": [
+    "Greek Monuments"
+   ],
+   "text": [
+    "Phi Beta Sigma Fraternity, Incorporated\n- Chapter Name: Xi Lambda\n- Founder’s Day: January 9, 1914\n- Charter Day: February 13, 1935\n- Chapter Status: Active\n- Motto: Culture For Service and Service For Humanity"
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    32.4,
+    52.3
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012812"
+  },
+  {
+   "name": "Poultry Building",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Poultry Building"
+  },
+  {
+   "name": "Quattro Cavalli",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [
+    "Kentucky State University unveiled a rare replica of the Quattro Cavalli statue on its campus Friday, Aug. 21, 2020.",
+    "Quattro Cavalli, also known as the Horses of Saint Mark’s, are one of the world’s most mysterious statuary.",
+    "While the original set of four gilded copper horses are on display inside St. Mark’s Basilica in Venice, a replica stands in position on the loggia. The only replica in the United States resides at Kentucky State University.",
+    "The Italian horses, positioned to look Onward and Upward, will serve as a vital tourism landmark and community gathering place to learn the significance of this replica of one of the most magnificent statues to survive from classical antiquity.",
+    "The Quattro Cavalli are positioned on campus to face toward the Kentucky Capitol rotunda — reinforcing the role of Kentucky State University as the state’s only federally sponsored historically black land-grant university.",
+    "The horses are also known in Italy as Quadriga Curvalis when a chariot is being pulled behind them. They were forged by the Battaglia Fine Arts Foundry in Milan, Italy in 1978. The horses are accompanied by the Kentucky State University, Commonwealth of Kentucky and the United States Flag to welcome all visitors to campus."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    -226.1,
+    -173.6
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012825"
+  },
+  {
+   "name": "Red Barn",
+   "cats": [],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    332.0,
+    173.5
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!s/Red Barn"
+  },
+  {
+   "name": "Research Equipment Storage",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Research Equipment Storage"
+  },
+  {
+   "name": "Robert H. Jordan Warehouse & Facility Management Building",
+   "cats": [
+    "Administrative Offices"
+   ],
+   "text": [
+    "As Kentucky State University grew, so too did its needs for additional warehouse and maintenance space.",
+    "In 1968 a second Jordan building was built next door and was named in honor of Robert H. Jordan, a graduate of Kentucky State University and a former President of the National Alumni Association from 1935-1946.",
+    "The front of the Jordan Building is covered in photos from the Center of Excellence for the Study of Kentucky African Americans (CESKAA) spanning the decades of Kentucky State University leading to its 130th anniversary celebration. The Jordan building serves as the main offices for the dedicated facilities team that cares for nearly every structure on campus."
+   ],
+   "place": "r-h-jordan-maintenance-warehouse-building",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012939"
+  },
+  {
+   "name": "Rosenwald Center for 4-H Youth Development",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [
+    "This facility is a 15,000-square foot facility that was constructed with funding from the U.S. Department of Agriculture (USDA) and was completed in January 2013.",
+    "The center has six classrooms, three observation rooms, four offices, one large multi-purpose room, one conference room, and a fully-certified kitchen. Its design allows Kentucky State University students to observe practices in teaching and learning in classroom settings.",
+    "In the newly-repurposed center, staff and faculty implement programs such as 4-H Clubs, 4-H Camps, in-school and after-school programs to give youth safe and supervised places to spend time and the chance to learn new skills, develop their interests and spend meaningful time with their peers and mentors.",
+    "These 4-H programs are designed to serve children and youth in kindergarten through eighth grade. 4-H enrichment activities focus on the sciences, health & well-being, and civic education and will be delivered through curricula developed by KSU 4-H Staff and the National 4-H Council.",
+    "The building is named in honor of Julius Rosenwald who provided funds to KSU to build and run a school for African American KSU students to teach elementary students in Frankfort in 1908."
+   ],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1010604"
+  },
+  {
+   "name": "Rufus Ballard Atwood Outdoor Amphitheater",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [
+    "Built in 1989, the Atwood Amphitheater honors a proud scholar, progressive humanist, and a dedicated public servant.  Dr. Rufus Ballard Atwood is recognized as the longest serving president in Kentucky State University’s history from 1929 to 1962.",
+    "The monument to his legacy was built with funds raised by Kentucky State University and the KSU National Alumni Association.  The columns and many of the bricks used to build and adorn the amphitheater were taken from Atwood Hall which was torn down in 1977 and are a prominent part of the amphitheater.",
+    "Performances and productions take place at the Atwood Amphitheater annually. Students are often found on Spring and Fall days enjoying the space as an outdoor learning location."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    -6.3,
+    271.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012906",
+   "z": 2.0
+  },
+  {
+   "name": "Rufus Ballard Atwood Research Facility",
+   "cats": [
+    "Academics",
+    "Agriculture / Land Grant"
+   ],
+   "text": [
+    "In 1939, a dedicated cafeteria was completed at Kentucky State University.  It was named after Dr. Edward Ellsworth Underwood, a physician in Frankfort, KY.",
+    "He was the first African American to serve on the Board of Trustees at Kentucky State University (what is now the Board of Regents). Dr. Underwood served as the school physician and provided much needed services due to segregated facilities at the time.",
+    "In 1984, the addition of a new cafeteria was completed on the student center and continued to hold Dr. Underwood’s name.",
+    "On August 26, 1986, the facility was rededicated the Atwood Agricultural Research Building honoring the late President Rufus B. Atwood.  The remodel was funded by the United States Department of Agriculture.",
+    "The building included 17,000 square feet of office space and laboratory space. It continued serving in this function until 2012. A complete renovation took place and the facility reopened in October of 2020."
+   ],
+   "place": "rufus-ballard-atwood-research-facility",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012870"
+  },
+  {
+   "name": "Sigma Gamma Rho Sorority, Inc.",
+   "cats": [
+    "Greek Monuments"
+   ],
+   "text": [
+    "Sigma Gamma Rho Sorority, Incorporated\n- Chapter Name: Lambda\n- Founder’s Day: November 12, 1922\n- Charter Day: April 15, 1947\n- Chapter Status: Inactive (Returning Fall 2025)\n- Motto: Greater Service, Greater Progress"
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    37.1,
+    51.5
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012810"
+  },
+  {
+   "name": "South Campus Entrance",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    -28.2,
+    -1037.9
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1013084"
+  },
+  {
+   "name": "Stable Club Complex",
+   "cats": [
+    "Athletics"
+   ],
+   "text": [
+    "Shown on the official KSU campus map beside the Alumni Stadium football field."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    372.0,
+    -837.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152",
+   "z": -11.5
+  },
+  {
+   "name": "State Softball Stadium",
+   "cats": [
+    "Athletics"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1010688"
+  },
+  {
+   "name": "Tennis Complex",
+   "cats": [
+    "Athletics"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    507.0,
+    -1087.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/983854"
+  },
+  {
+   "name": "The Halls",
+   "cats": [
+    "Residential Housing"
+   ],
+   "text": [
+    "Originally named New Men’s Dormitory #2 when it opened in 1967, following the death of Whitney Moore Young Jr. in 1971, it was renamed in his honor Young Hall.",
+    "The building was the largest residence hall on campus until 2023 with a size of 78,801 square feet.  At its peak, the building housed 324 students and included study rooms, recreation rooms, lounges and counselor apartments.",
+    "The building was remodeled extensively in 1986 and when in 2008, Kentucky State University’s new residence hall was completed, the building was renamed “The Halls”. In 2019, The Halls received a refit and welcomed students back following additional renovations and upgrades."
+   ],
+   "place": "the-halls",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012946"
+  },
+  {
+   "name": "Thorobred Hall",
+   "cats": [
+    "Residential Housing"
+   ],
+   "text": [
+    "Opened in the summer of 2023, Thorobred Hall houses 408 residents on five floors. The building offers only suite style living with singles, doubles and quad style apartments.",
+    "Each room comes with full-size beds and moveable furniture optimizing student living spaces. Twelve study rooms are located throughout the building for students to utilize throughout their stay."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    256.0,
+    -126.0
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1010670"
+  },
+  {
+   "name": "Thorobred Trail",
+   "cats": [
+    "Walking Trails"
+   ],
+   "text": [
+    "The Thorobred Trail is a 0.8 mile paved trail that links downtown Frankfort to Kentucky State University. The trail can be accessed from the Exum Center or near the Commonwealth Credit Union in downtown Frankfort.",
+    "The trail follows an old railroad bed before turning and going into Kentucky State University. The trail is for foot traffic only and closes each day at sundown. The trail has steep grades so please use caution and please remain on the trail at all times.",
+    "Since the Thorobred Trail opened in 2021, KSU Students and Community members can walk from the Softball Stadium all the way to the Baseball Stadium on a secure path."
+   ],
+   "place": null,
+   "near": "william-exum-center",
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/983859"
+  },
+  {
+   "name": "Track",
+   "cats": [
+    "Athletics"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    481.6,
+    -967.8
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/983853"
+  },
+  {
+   "name": "University Fountain",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    69.9,
+    66.4
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012815"
+  },
+  {
+   "name": "W. Frank Shauntee Hall",
+   "cats": [
+    "Academics",
+    "Administrative Offices",
+    "Athletics"
+   ],
+   "text": [
+    "Named the W. Frank Shauntee Industrial Arts Building in 1970, the building provided 19,740 square feet of floor space for labs, machine rooms, classrooms, and faculty offices.",
+    "The building was dedicated under President Carl M. Hill and taught generations of graduates in the skills of electricity, drafting, power mechanisms, metal work and many other subjects. Dr. Shauntee served on the Kentucky State University faculty for 25 years.",
+    "Today, the building is being renovated to welcome multiple university departments and is the temporary home of some Athletic Offices & team meeting spaces."
+   ],
+   "place": "shauntee-hall",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012944"
+  },
+  {
+   "name": "Water Runoff Plots",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/Water Runoff Plots"
+  },
+  {
+   "name": "West Farm",
+   "cats": [
+    "Agriculture / Land Grant"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!s/West Farm"
+  },
+  {
+   "name": "Whitney M. Young, Jr. Statue",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [
+    "Commissioned by the Kentucky State University National Alumni Association to honor one of Kentucky State University’s most distinguished graduates and a World War II veteran, Mr. Whitney Moore Young, Jr.",
+    "Completed in 1998 by Ed Hamilton in Louisville, KY, Young’s hand is extended to greet all visitors to campus.  Young served as the Executive Director of the National Urban League from 1961 until his death in 1971 and fought tirelessly to end employment discrimination.",
+    "Dr. Gashaw Lake, a professor at Kentucky State University conceived and promoted the idea of a statue complex in Mr. Young’s honor starting in 1991."
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    -56.1,
+    -25.6
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012824",
+   "z": 0.0
+  },
+  {
+   "name": "Whitney Moore Young, Jr. Hall",
+   "cats": [
+    "Residential Housing"
+   ],
+   "text": [
+    "The Whitney Moore Young, Jr. Hall was completed in 2008 and is a five story, 47,300 square foot residence hall.",
+    "It houses 140 students and includes classroom space, a multi-purpose room, and other auxiliary facilities.  Named in honor of Mr. Young, one of Kentucky State University’s most distinguished alumnus.",
+    "The facility is filled with 2 bedroom suites and is located next to the Mary Sias Bridge. Built into the sides of the facility in masonry is a rendering of Jackson Hall, the university’s first permanent structure that still stands today."
+   ],
+   "place": "new-whitney-young-hall",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012947"
+  },
+  {
+   "name": "William Cecilius Bell Gymnasium",
+   "cats": [
+    "Academics",
+    "Athletics"
+   ],
+   "text": [
+    "Completed in 1932, the original Bell Health Building provided seating for 700 fans and performance attendees.",
+    "Dr. W. C. Bell, then the State Superintendent of Public Instruction, was instrumental in helping realize a dedicated facility for the health and wellness of students on campus.  In recognition of this effort and for his service to the Commonwealth of Kentucky, the building bore his name.",
+    "In 1960, the original Bell Gym was unfortunately destroyed following student riots on campus.",
+    "President Atwood oversaw the construction of the first Bell Health Building and in 1962, he presided over the grand opening of what is today Bell Gymnasium.",
+    "The building provided a large game floor, classrooms, team rooms and offices for professors.  Bell Gym would receive another renovation in 2018-2019 and is used as a practice & competition facility for court sports to this day.",
+    "The Promising Youth Center for Excellence (PYCE) is a youth empowerment program focusing on at-risk middle school children, ages 8-16, in Franklin County, Kentucky. Their offices and classrooms are located on the ground floor of Bell Gymnasium.",
+    "The project offers youth a comprehensive intervention program of support and education via one-to-one and small group mentoring and tutoring by college student volunteers. Their activities enhance and educate the youth with academic enrichment, life skills, personal development and wellness, disease prevention, delinquency prevention, cultural enrichment, career development and more."
+   ],
+   "place": "bell-gym",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012871"
+  },
+  {
+   "name": "William H. Exum Center",
+   "cats": [
+    "Academics",
+    "Administrative Offices",
+    "Athletics"
+   ],
+   "text": [
+    "Built in 1994, the new athletic & education building was named after Dr. William Exum, coach, professor and athletic director at Kentucky State from 1949 to 1977.  Among his many accomplishments, Dr. Exum led Kentucky State’s 1964 cross country track team to the National Collegiate Athletic Association Championship, was Athletic Director during Kentucky State’s NAIA basketball wins in 1970, 1971 and 1972, and served as a manager of the Track and Field Team at the 1972 and 1976 Olympics. The Exum Center replaced the Capitol Plaza Development as the home to the Thorobred Basketball Teams.",
+    "The Center allows for 2,750 fans, houses many athletic offices, the campus competition pool, exercise facilities, racquetball courts, classrooms, and other facilities.",
+    "Indoor Commencements and other exercises are often held in the Exum Center and it is available for usage by other Government agencies and Non-Profit Organizations for events on campus.",
+    "In Spring of 2025, the largest program on campus, the College of Nursing, began moving into the office and classroom space from Betty White displacing the current offerings to other locations on campus. In March 2025, the Kentucky Legislature approved $5,000,000 to design a state of the art Health Sciences Building on campus."
+   ],
+   "place": "william-exum-center",
+   "near": null,
+   "pos": null,
+   "url": "https://map.kysu.edu/?id=2152#!m/1012949"
+  },
+  {
+   "name": "Yellow Brick Road",
+   "cats": [
+    "Campus Landmarks"
+   ],
+   "text": [],
+   "place": null,
+   "near": null,
+   "pos": [
+    -16.1,
+    146.4
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1013092"
+  },
+  {
+   "name": "Zeta Phi Beta Sorority, Inc.",
+   "cats": [
+    "Greek Monuments"
+   ],
+   "text": [
+    "Zeta Phi Beta Sorority, Incorporated\n- Chapter Name: Eta Alpha\n- Founder’s Day: January 16, 1920\n- Chapter Status: Active\n- Motto: A community-conscious, action-oriented organization"
+   ],
+   "place": null,
+   "near": null,
+   "pos": [
+    41.3,
+    53.9
+   ],
+   "url": "https://map.kysu.edu/?id=2152#!m/1012806"
+  }
+ ]
+}

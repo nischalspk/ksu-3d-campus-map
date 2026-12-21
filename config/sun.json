@@ -1,0 +1,7 @@
+{
+ "azimuth_deg": 109.0,
+ "elevation_deg": 64.0,
+ "method": "darkest predicted shadows in NAIP 2024 sharp layer",
+ "buildings": 1366,
+ "contrast": 0.129
+}

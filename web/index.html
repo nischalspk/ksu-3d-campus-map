@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kentucky State University · 3D campus map</title>
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<meta name="claude:search" content="An interactive 3D map of the Kentucky State University campus in Frankfort, Kentucky, built from open map data, lidar and aerial photos. Fly over the campus and town or walk the grounds at eye level, with game-style green and gold name tags over the campus buildings and a list that glides to each building, the main campus or the State Capitol. It looks like a photo-real aerial city model, similar to a 3D globe or flight-simulator view.">
+<link rel="icon" href="data:,">
+<style>
+  :root { --ink: #f4f1ea; --panel: rgba(20, 24, 28, 0.72); --line: rgba(255, 255, 255, 0.14); --accent: #e3b341; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #9fb3c8; font: 14px/1.4 system-ui, "Segoe UI", sans-serif; color: var(--ink); }
+  canvas { display: block; }
+  .panel { position: fixed; background: var(--panel); backdrop-filter: blur(8px); border: 1px solid var(--line); border-radius: 10px; }
+  #top { top: 12px; left: 12px; padding: 12px 14px; max-width: 360px; }
+  #top h1 { font-size: 15px; margin: 0 0 2px; letter-spacing: 0.2px; }
+  #top .sub { opacity: 0.7; font-size: 12px; margin-bottom: 10px; }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  button { font: inherit; font-size: 13px; color: var(--ink); background: rgba(255, 255, 255, 0.08); border: 1px solid var(--line);
+           border-radius: 7px; padding: 5px 10px; cursor: pointer; }
+  button:hover { background: rgba(255, 255, 255, 0.16); }
+  button.on { background: var(--accent); color: #1b1b1b; border-color: var(--accent); }
+  select { font: inherit; font-size: 13px; color: var(--ink); background: rgba(255, 255, 255, 0.08); border: 1px solid var(--line);
+           border-radius: 7px; padding: 6px 8px; width: 100%; cursor: pointer; }
+  select option { color: #1b1b1b; background: #f4f1ea; }
+  #top { max-height: calc(100vh - 90px); overflow-y: auto; }
+  #top .head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  #fold { padding: 2px 8px; font-size: 12px; }
+  #top.folded > :not(.head) { display: none; }
+  .label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.6px; opacity: 0.6; margin-top: 10px; }
+  #help { bottom: 34px; left: 12px; padding: 8px 12px; font-size: 12px; opacity: 0.92; }
+  #stats { top: 12px; right: 12px; padding: 6px 10px; font: 12px ui-monospace, Consolas, monospace; text-align: right; }
+  #credits { position: fixed; bottom: 8px; left: 12px; right: 12px; font-size: 11px; opacity: 0.85; text-shadow: 0 1px 2px #0008; }
+  /* loading screen: the horse is a strip of 8 frames stepped with a transform, which keeps running
+     while the page is busy building the map */
+  #loading { position: fixed; inset: 0; display: grid; place-items: center; background: #f4f1ea; color: #1f2a22; z-index: 10; transition: opacity 0.6s; }
+  #loading > div { text-align: center; width: min(420px, 86vw); }
+  #loading .horse { width: 100%; aspect-ratio: 564 / 382; overflow: hidden; }
+  #loading .horse img { display: block; width: 800%; max-width: none; animation: gallop 0.7s steps(8) infinite; will-change: transform; }
+  @keyframes gallop { to { transform: translateX(-100%); } }
+  #loading .track { height: 4px; margin: -12px 0 18px; overflow: hidden; -webkit-mask: linear-gradient(90deg, transparent, #000 20% 80%, transparent); mask: linear-gradient(90deg, transparent, #000 20% 80%, transparent); }
+  #loading .track i { display: block; width: calc(100% + 96px); height: 100%; background: repeating-linear-gradient(90deg, #0f6b3a 0 30px, transparent 30px 48px); animation: ground 0.22s linear infinite; }
+  @keyframes ground { to { transform: translateX(-48px); } }
+  #loading .bar { width: 260px; height: 6px; background: #dcd6c8; border-radius: 3px; margin: 0 auto; overflow: hidden; }
+  #loading .bar i { display: block; height: 100%; width: 0; background: #0f6b3a; transition: width 0.2s; }
+  @media (prefers-reduced-motion: reduce) { #loading .horse img, #loading .track i { animation: none; } }
+  #walkhint { position: fixed; inset: 0; display: none; place-items: center; pointer-events: none; }
+  #walkhint span { background: var(--panel); padding: 10px 16px; border-radius: 8px; border: 1px solid var(--line); }
+  /* building labels: game-style map tags in KSU green and gold */
+  :root { --ksu-green: #0f5a35; --ksu-green-hi: #1d8a50; --ksu-gold: #f2c230; --ksu-gold-dk: #b8860b; }
+  #labels { position: fixed; inset: 0; pointer-events: none; overflow: hidden; z-index: 1; }
+  #labels.off { display: none; }
+  .tag { position: absolute; left: 0; top: 0; display: flex; flex-direction: column; align-items: center;
+         will-change: transform, opacity; transition: opacity 0.25s; pointer-events: none; }
+  .tag.hidden { opacity: 0 !important; }
+  .tag.hidden .card { pointer-events: none; }
+  .tag .card { pointer-events: auto; cursor: pointer; display: flex; align-items: center; gap: 7px; border: 0;
+         padding: 3px 12px 3px 3px; border-radius: 999px; font: 700 13px/1 system-ui, "Segoe UI", sans-serif;
+         color: #fff; letter-spacing: 0.15px; white-space: nowrap; max-width: 250px;
+         background: linear-gradient(180deg, var(--ksu-green-hi), var(--ksu-green) 60%, #0a4227);
+         box-shadow: 0 0 0 2px var(--ksu-gold), 0 0 0 4px rgba(0, 0, 0, 0.35), 0 6px 14px rgba(0, 0, 0, 0.45),
+                     inset 0 1px 0 rgba(255, 255, 255, 0.35);
+         text-shadow: 0 1px 1px rgba(0, 0, 0, 0.6); transform-origin: 50% 100%; transition: transform 0.15s, filter 0.15s;
+         animation: bob 3.2s ease-in-out infinite; }
+  .tag .card:hover, .tag.active .card { transform: scale(1.12); filter: brightness(1.12); }
+  .tag.active .card { background: linear-gradient(180deg, #ffe07a, var(--ksu-gold) 60%, var(--ksu-gold-dk)); color: #1b1b1b; text-shadow: none;
+         box-shadow: 0 0 0 2px #fff, 0 0 0 4px rgba(0, 0, 0, 0.35), 0 0 18px rgba(242, 194, 48, 0.9); }
+  .tag .name { overflow: hidden; text-overflow: ellipsis; padding: 6px 0; }
+  .tag .badge { flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+         background: radial-gradient(circle at 35% 30%, #fff3b8, var(--ksu-gold) 55%, var(--ksu-gold-dk));
+         box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.25); color: var(--ksu-green); }
+  .tag .badge svg { width: 16px; height: 16px; }
+  .tag .stem { width: 3px; height: 26px; background: linear-gradient(var(--ksu-gold), rgba(242, 194, 48, 0.25));
+         border-radius: 2px; box-shadow: 0 0 3px rgba(0, 0, 0, 0.5); }
+  .tag .dot { position: relative; width: 10px; height: 10px; margin-top: -3px; border-radius: 50%; background: var(--ksu-gold);
+         box-shadow: 0 0 0 2px var(--ksu-green), 0 0 6px rgba(0, 0, 0, 0.6); }
+  .tag .dot::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--ksu-gold);
+         animation: ping 2.2s ease-out infinite; }
+  /* landmark tags (statues, fountain, entrances, Greek markers): smaller, gold, with a green badge */
+  .tag.mini .card { font-size: 11px; padding: 2px 9px 2px 2px; gap: 5px; max-width: 200px; color: #1b1b1b; text-shadow: none;
+         background: linear-gradient(180deg, #ffe58f, var(--ksu-gold) 65%, var(--ksu-gold-dk));
+         box-shadow: 0 0 0 2px var(--ksu-green), 0 0 0 3px rgba(0, 0, 0, 0.3), 0 4px 10px rgba(0, 0, 0, 0.4); animation: none; }
+  .tag.mini .name { padding: 4px 0; }
+  .tag.mini .badge { width: 19px; height: 19px; background: radial-gradient(circle at 35% 30%, var(--ksu-green-hi), var(--ksu-green)); color: #ffe58f; }
+  .tag.mini .badge svg { width: 12px; height: 12px; }
+  .tag.mini .stem { height: 16px; width: 2px; }
+  .tag.mini .dot { width: 7px; height: 7px; }
+  .tag.mini .dot::after { display: none; }
+  .tag.mini.active .card { background: #fff; box-shadow: 0 0 0 2px var(--ksu-gold), 0 0 14px rgba(242, 194, 48, 0.9); }
+  @keyframes bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -3px; } }
+  @keyframes ping { 0% { transform: scale(0.4); opacity: 0.9; } 100% { transform: scale(2.2); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .tag .card, .tag .dot::after { animation: none; } }
+  #top, #help, #stats, #credits { z-index: 2; }
+  #crosshair { position: fixed; left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px; border-radius: 50%; background: #fff9; display: none; }
+  [hidden] { display: none !important; }
+  /* search and info cards (text from the official KSU campus map) */
+  input[type=search] { font: inherit; font-size: 13px; color: var(--ink); background: rgba(255, 255, 255, 0.08); border: 1px solid var(--line);
+                       border-radius: 7px; padding: 6px 9px; width: 100%; }
+  input[type=search]::placeholder { color: var(--ink); opacity: 0.55; }
+  input[type=search]:focus, select:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  #results { list-style: none; margin: 4px 0 0; padding: 0; width: 100%; max-height: 260px; overflow-y: auto; }
+  #results li { padding: 6px 8px; border-radius: 6px; cursor: pointer; display: flex; flex-direction: column; gap: 1px; }
+  #results li:hover, #results li.sel { background: rgba(255, 255, 255, 0.12); }
+  #results li small { opacity: 0.6; font-size: 11px; }
+  #results li.none { cursor: default; opacity: 0.65; }
+  #info { top: 52px; right: 12px; width: min(380px, calc(100vw - 24px)); max-height: calc(100vh - 170px); overflow-y: auto;
+          padding: 14px 16px 12px; z-index: 3; display: none; }
+  #info.open { display: block; }
+  #info .ihead { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+  #info h2 { font-size: 17px; line-height: 1.25; margin: 0; color: #fff; }
+  #info-close { flex: none; padding: 2px 9px; font-size: 16px; line-height: 1.2; }
+  #info .chips { display: flex; flex-wrap: wrap; gap: 5px; margin: 8px 0 2px; }
+  #info .chip { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: rgba(29, 138, 80, 0.55); border: 1px solid rgba(242, 194, 48, 0.55); }
+  #info .body p { margin: 9px 0 0; font-size: 13.5px; line-height: 1.5; }
+  #info .body ul { margin: 8px 0 0; padding-left: 18px; font-size: 13.5px; }
+  #info .empty { opacity: 0.7; font-style: italic; margin-top: 10px; }
+  #info .actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  #info .actions a { font-size: 13px; color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 7px; padding: 5px 10px;
+                     background: rgba(255, 255, 255, 0.08); }
+  #info .actions a:hover { background: rgba(255, 255, 255, 0.16); }
+  #info .src { margin-top: 10px; font-size: 11px; opacity: 0.6; }
+  /* basemap selector, bottom right */
+  #basemap { position: fixed; right: 12px; bottom: 40px; z-index: 4; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+  #basemap-btn { display: flex; align-items: center; gap: 8px; padding: 5px 12px 5px 5px; background: var(--panel); backdrop-filter: blur(8px); }
+  #basemap-btn img { width: 46px; height: 34px; object-fit: cover; border-radius: 5px; display: block; }
+  #basemap-list { list-style: none; margin: 0; padding: 6px; width: 250px; max-height: calc(100vh - 150px); overflow-y: auto; }
+  #basemap-list li { display: flex; align-items: center; gap: 12px; padding: 4px; border-radius: 8px; cursor: pointer; border: 1px solid transparent; }
+  #basemap-list li:hover { background: rgba(255, 255, 255, 0.12); }
+  #basemap-list li[aria-selected="true"] { border-color: var(--accent); background: rgba(227, 179, 65, 0.2); }
+  #basemap-list img { width: 96px; height: 64px; object-fit: cover; border-radius: 6px; display: block; }
+  body.flatmap #credits { color: #222; text-shadow: none; }
+  /* find a route */
+  .wide { width: 100%; font-weight: 600; border-color: var(--accent); }
+  #route { top: 12px; left: 12px; width: min(330px, calc(100vw - 24px)); max-height: calc(100vh - 90px); overflow-y: auto; padding: 12px 14px; z-index: 4; }
+  #route h2 { font-size: 15px; margin: 0; }
+  #route .ihead { display: flex; align-items: center; justify-content: space-between; }
+  #route-close { padding: 2px 9px; font-size: 16px; line-height: 1.2; }
+  #route label.label { display: block; }
+  #route .end { display: flex; gap: 6px; margin-top: 4px; }
+  #route .end button.on { background: var(--accent); color: #1b1b1b; }
+  .suggest { list-style: none; margin: 4px 0 0; padding: 2px; max-height: 190px; overflow-y: auto; border: 1px solid var(--line); border-radius: 7px; background: rgba(10, 12, 14, 0.6); }
+  .suggest li { padding: 5px 8px; border-radius: 6px; cursor: pointer; display: flex; flex-direction: column; }
+  .suggest li:hover, .suggest li.sel { background: rgba(255, 255, 255, 0.14); }
+  .suggest li small { opacity: 0.6; font-size: 11px; }
+  .swaprow { display: flex; justify-content: flex-end; margin-top: 6px; }
+  .swaprow button { padding: 2px 9px; font-size: 12px; }
+  #route-hint { margin-top: 6px; color: var(--accent); font-size: 13px; }
+  #route .opts { display: flex; flex-direction: column; gap: 6px; margin: 10px 0 8px; font-size: 13px; }
+  #route .opts select { width: auto; padding: 3px 6px; margin-left: 4px; }
+  #route-results { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 4px; }
+  #route-results:empty::after { content: "Choose a start and a destination."; grid-column: 1 / -1; font-size: 13px; opacity: 0.65; }
+  .route-card { display: flex; flex-direction: column; align-items: flex-start; text-align: left; padding: 7px 10px; border-width: 2px; }
+  .route-card strong { font-size: 18px; }
+  .route-card.on { color: var(--ink); }
+  .route-card .mode, .route-card .dist { font-size: 12px; opacity: 0.85; }
+  .route-card.walk.on { border-color: #1e7bff; background: rgba(30, 123, 255, 0.3); }
+  .route-card.drive.on { border-color: #a23bd6; background: rgba(162, 59, 214, 0.3); }
+  #route-note { margin-top: 8px; font-size: 11.5px; opacity: 0.75; }
+  .pin { position: fixed; left: -13px; top: -13px; width: 26px; height: 26px; border-radius: 50%; border: 3px solid #fff; color: #fff; z-index: 2;
+         font: 700 12px/20px system-ui, sans-serif; text-align: center; pointer-events: none; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5); }
+  .pin.from { background: #1d8a50; }
+  .pin.to { background: #d63a2f; }
+  @media (max-width: 760px) { #route { max-height: 62vh; } }
+  @media (max-width: 760px) { #info { top: auto; bottom: 40px; max-height: 55vh; } }
+</style>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/" } }
+</script>
+</head>
+<body>
+<div id="loading" role="status" aria-label="Loading"><div><div class="horse" aria-hidden="true"><img src="horse.svg?v=3" alt=""></div><div class="track" aria-hidden="true"><i></i></div><div class="bar"><i id="bar"></i></div></div></div>
+
+<div id="top" class="panel">
+  <div class="head"><h1>Kentucky State University</h1><button id="fold" aria-expanded="true" title="Hide or show the menu">Hide</button></div>
+  <div class="sub">Frankfort, Kentucky · 3D campus map</div>
+  <div class="row"><button id="route-open" class="wide">Find a Route</button></div>
+  <div class="label">Mode</div>
+  <div class="row"><button id="mode-fly" class="on">Fly</button><button id="mode-walk">Walk</button><button id="full">Full screen</button><button id="labels-toggle" class="on">Labels</button></div>
+  <div class="label">Go to</div>
+  <div class="row" id="views"></div>
+  <div class="label" hidden>Campus buildings</div>
+  <div class="row" hidden><select id="places" aria-label="Go to a campus building"><option value="">Choose a building…</option></select></div>
+  <div id="find" hidden>
+    <div class="label" hidden>Search the campus</div>
+    <div class="row" hidden><input id="search" type="search" placeholder="Building, office, landmark…" autocomplete="off"
+         aria-label="Search the campus" aria-controls="results" aria-autocomplete="list"></div>
+    <div class="row"><select id="cats" aria-label="Browse a category"><option value="">Browse a category…</option></select></div>
+    <ul id="results" role="listbox" aria-label="Search results"></ul>
+  </div>
+</div>
+
+<section id="route" class="panel" aria-label="Find a Route" hidden>
+  <div class="ihead"><h2>Find a Route</h2><button id="route-close" aria-label="Close">×</button></div>
+  <label class="label" for="route-from">From</label>
+  <div class="end"><input id="route-from" type="search" placeholder="Search for a location name" autocomplete="off"><button id="route-from-pick" title="Pick the start on the map">Map</button></div>
+  <ul id="route-from-list" class="suggest" role="listbox" hidden></ul>
+  <div class="swaprow"><button id="route-swap" title="Swap start and destination">⇅ Swap</button></div>
+  <label class="label" for="route-to">To</label>
+  <div class="end"><input id="route-to" type="search" placeholder="Search for a location name" autocomplete="off"><button id="route-to-pick" title="Pick the destination on the map">Map</button></div>
+  <ul id="route-to-list" class="suggest" role="listbox" hidden></ul>
+  <div id="route-hint" hidden>Click a spot on the map.</div>
+  <div class="opts">
+    <label>Sort by <select id="route-sort"><option value="relevance">Relevance</option><option value="name">Name</option></select></label>
+    <label><input id="route-stairs" type="checkbox"> Avoid stairs (walking)</label>
+  </div>
+  <select id="route-speed" aria-label="Walking speed"></select>
+  <div class="label">Results</div>
+  <div id="route-results"></div>
+  <div id="route-note" aria-live="polite"></div>
+</section>
+
+<section id="info" class="panel" aria-live="polite" aria-labelledby="info-title">
+  <div class="ihead"><h2 id="info-title"></h2><button id="info-close" aria-label="Close">×</button></div>
+  <div class="chips" id="info-cats"></div>
+  <div class="body" id="info-body"></div>
+  <div class="actions" id="info-actions"></div>
+  <div class="src">From the official Kentucky State University campus map</div>
+</section>
+
+<div id="basemap">
+  <ul id="basemap-list" class="panel" role="listbox" aria-label="Basemap" hidden style="position:static"></ul>
+  <button id="basemap-btn" class="panel" style="position:static" aria-haspopup="listbox" aria-expanded="false" title="Choose a basemap"><img alt=""><span>Basemap</span></button>
+</div>
+
+<div id="help" class="panel"></div>
+<div id="stats" class="panel"></div>
+<div id="credits"></div>
+<div id="walkhint"><span id="walkhinttext">Click to walk · Esc to stop</span></div>
+<div id="crosshair"></div>
+
+<!-- the ?v= stamp changes with each export (scripts/export_web.py), so browsers never run a stale copy -->
+<script type="module" src="./main.js?v=20261215-0217"></script>
+</body>
+</html>

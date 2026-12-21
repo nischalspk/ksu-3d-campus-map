@@ -1,0 +1,12 @@
+# Large source/intermediate data (regenerate with run.ps1)
+/data/
+/reference/
+# Dependencies and local tooling
+web/node_modules/
+.claude/
+# OS/editor
+Thumbs.db
+.DS_Store
+*.blend1
+__pycache__/
+*.pyc
