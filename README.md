@@ -7,7 +7,7 @@ browser. It is built from public map, elevation and aerial data.
 > information and descriptions from the [official campus map](https://map.kysu.edu/?id=2152) belong to the university.
 
 **Live demo:** <https://nischalspk.github.io/ksu-3d-campus-map/>  
-**Video:** _add your link here_
+**Video:** [Watch the 75-second demo](docs/demo.mp4)
 
 ![Campus overview with labelled buildings](docs/overview.jpg)
 
