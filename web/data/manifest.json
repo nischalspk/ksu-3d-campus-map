@@ -4726,7 +4726,7 @@
  "textures": {
   "ground": [
    {
-    "file": "tex_coarse.jpg",
+    "file": "tex_coarse.webp",
     "x_min": -60000,
     "y_min": -60000,
     "size": 120000,
@@ -4734,7 +4734,7 @@
     "m_per_px": 29.3
    },
    {
-    "file": "tex_medium.jpg",
+    "file": "tex_medium.webp",
     "x_min": -6500,
     "y_min": -6500,
     "size": 13000,
@@ -4742,7 +4742,7 @@
     "m_per_px": 3.17
    },
    {
-    "file": "tex_sharp.jpg",
+    "file": "tex_sharp.webp",
     "x_min": -1700,
     "y_min": -1700,
     "size": 3400,
@@ -4750,7 +4750,7 @@
     "m_per_px": 0.83
    },
    {
-    "file": "tex_cs_00.jpg",
+    "file": "tex_cs_00.webp",
     "x_min": -780.0,
     "y_min": -200.0,
     "size": 700.0,
@@ -4758,7 +4758,7 @@
     "m_per_px": 0.2
    },
    {
-    "file": "tex_cs_01.jpg",
+    "file": "tex_cs_01.webp",
     "x_min": -80.0,
     "y_min": -200.0,
     "size": 700.0,
@@ -4766,7 +4766,7 @@
     "m_per_px": 0.2
    },
    {
-    "file": "tex_cs_10.jpg",
+    "file": "tex_cs_10.webp",
     "x_min": -780.0,
     "y_min": -900.0,
     "size": 700.0,
@@ -4774,7 +4774,7 @@
     "m_per_px": 0.2
    },
    {
-    "file": "tex_cs_11.jpg",
+    "file": "tex_cs_11.webp",
     "x_min": -80.0,
     "y_min": -900.0,
     "size": 700.0,
@@ -4784,7 +4784,7 @@
   ],
   "roof": [
    {
-    "file": "tex_medium.jpg",
+    "file": "tex_medium.webp",
     "x_min": -6500,
     "y_min": -6500,
     "size": 13000,
@@ -4792,7 +4792,7 @@
     "m_per_px": 3.17
    },
    {
-    "file": "tex_sharp.jpg",
+    "file": "tex_sharp.webp",
     "x_min": -1700,
     "y_min": -1700,
     "size": 3400,
@@ -4800,7 +4800,7 @@
     "m_per_px": 0.83
    },
    {
-    "file": "tex_roof.jpg",
+    "file": "tex_roof.webp",
     "x_min": -780,
     "y_min": -900,
     "size": 1400,

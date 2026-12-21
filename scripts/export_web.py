@@ -15,7 +15,7 @@ Output in web/data/:
   terrain.bin        float32 heights on a 4 m grid over the lidar terrain (row 0 = north)
   ring_mid.bin / ring_far.bin   indexed horizon rings: float32 xyz, then uint32 triangle indices
   trees.bin          float32 x, y, z, scale, rot per tree, sorted by 500 m tile and kind
-  tex_*.jpg          the graded aerial layers and the roof photo, at most 4096 px (WebGL-friendly)
+  tex_*.webp         the graded aerial layers and the roof photo, at most 4096 px (WebGL-friendly)
   sky.jpg            the Poly Haven sky, tone-mapped to 8-bit (made by scripts/blender/export_sky.py)
 """
 import base64
@@ -431,8 +431,8 @@ def export_tiles(layer, prefix, n=2):
     out = []
     for j in range(n):          # rows, north first
         for i in range(n):
-            name = f"{prefix}_{j}{i}.jpg"
-            im.crop((i * px, j * px, (i + 1) * px, (j + 1) * px)).save(OUT / name, quality=88)
+            name = f"{prefix}_{j}{i}.webp"
+            im.crop((i * px, j * px, (i + 1) * px, (j + 1) * px)).save(OUT / name, "WEBP", quality=82, method=6)
             out.append({"file": name, "x_min": meta["x_min"] + i * size, "y_min": meta["y_min"] + (n - 1 - j) * size,
                         "size": size, "px": px, "m_per_px": round(size / px, 2)})
     return out
@@ -444,7 +444,7 @@ def export_texture(layer, out_name):
     im = Image.open(src).convert("RGB")
     if max(im.size) > MAX_TEX:
         im = im.resize((MAX_TEX, MAX_TEX), Image.LANCZOS)
-    im.save(OUT / out_name, quality=90)
+    im.save(OUT / out_name, "WEBP", quality=82, method=6)
     return {"file": out_name, "x_min": meta["x_min"], "y_min": meta["y_min"], "size": meta["size"],
             "px": im.size[0], "m_per_px": round(meta["size"] / im.size[0], 2)}
 
@@ -487,12 +487,12 @@ def main():
     blocked = export_blocked()
     print(f"walls: {blocked['n']}x{blocked['n']} m footprint mask, {100 * blocked['share']:.1f}% built")
 
-    tex = {"ground": [export_texture(f"{l}_graded" if (DATA / "imagery" / f"{l}_graded.jpg").exists() else l, f"tex_{l}.jpg")
+    tex = {"ground": [export_texture(f"{l}_graded" if (DATA / "imagery" / f"{l}_graded.jpg").exists() else l, f"tex_{l}.webp")
                       for l in ("coarse", "medium", "sharp")]}
     if (DATA / "imagery" / "campus_summer.jpg").exists():  # 0.2 m summer ground over campus (pansharpen_ground.py)
         tex["ground"] += export_tiles("campus_summer", "tex_cs")
     roof_top = "campus3in_roofs" if (DATA / "imagery" / "campus3in_roofs.jpg").exists() else "campus3in"
-    tex["roof"] = [tex["ground"][1], tex["ground"][2], export_texture(roof_top, "tex_roof.jpg")]
+    tex["roof"] = [tex["ground"][1], tex["ground"][2], export_texture(roof_top, "tex_roof.webp")]
     sky = DATA / "web" / "sky.jpg"
     if sky.exists():
         shutil.copy(sky, OUT / "sky.jpg")
