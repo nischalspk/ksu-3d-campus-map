@@ -73,6 +73,10 @@ config/     area settings and hand-checked building details
 - Route times ignore hills, traffic, signals and parking. "Avoid stairs" is not an accessibility check.
 - Routes follow OpenStreetMap, so a missing path there is missing here.
 
+## License
+
+The code and files I made are released under the [MIT License](LICENSE). That does not cover the university's names and descriptions, or the data and images credited below, which keep their own terms.
+
 ## Data credits
 
 - Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL)
