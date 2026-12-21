@@ -75,7 +75,7 @@ config/     area settings and hand-checked building details
 
 ## License
 
-The code and files I made are released under the [MIT License](LICENSE). That does not cover the university's names and descriptions, or the data and images credited below, which keep their own terms.
+The code and files I made are released under the [MIT License](LICENSE). That does not cover the university's names, descriptions and building photos (`web/data/photos/`), or the data and images credited below, which keep their own terms.
 
 ## Data credits
 
@@ -84,3 +84,4 @@ The code and files I made are released under the [MIT License](LICENSE). That do
 - Imagery: USDA NAIP 2024; KyFromAbove, Commonwealth of Kentucky
 - Elevation and lidar: USGS 3DEP; KyFromAbove
 - Sky, leaves and bark: [Poly Haven](https://polyhaven.com/) (CC0)
+- Building photos: Kentucky State University, from the [official campus map](https://map.kysu.edu/?id=2152)

@@ -905,6 +905,9 @@ let info = null;
 if (man.info) {
   try { info = await (await fetch(dataUrl(man.info))).json(); } catch { info = null; }
 }
+// photos of the buildings taken from the official map (import_official_photos.py): card name -> file in data/photos/
+let photos = {};
+try { photos = await (await fetch(dataUrl('photos.json'))).json(); } catch { photos = {}; }
 const placeById = (id) => places.find((q) => q.id === id);
 function showCardForPlace(id) {
   if (!info) return;
@@ -928,6 +931,14 @@ function openCard(c, fly = true) {
   const cats = $('info-cats'); cats.replaceChildren();
   for (const k of c.cats) cats.appendChild(Object.assign(document.createElement('span'), { className: 'chip', textContent: k }));
   const body = $('info-body'); body.replaceChildren();
+  if (photos[c.name]) {   // the real photo from the official map, with its credit
+    const fig = document.createElement('figure'); fig.className = 'photo';
+    const img = Object.assign(document.createElement('img'), { alt: `Photo of ${c.name}`, decoding: 'async' });
+    img.onerror = () => fig.remove();
+    img.src = dataUrl('photos/' + photos[c.name]);
+    fig.append(img, Object.assign(document.createElement('figcaption'), { textContent: 'Photo: Kentucky State University (map.kysu.edu)' }));
+    body.appendChild(fig);
+  }
   let list = null;
   for (const para of c.text) {
     if (para.startsWith('- ')) {   // the Greek markers' "Chapter / Founder's Day / Motto" lines
@@ -1634,8 +1645,34 @@ function tick(now) {
   updateBoundary();
   renderFrame();
   updateLabels();
+  updateMapKit();
   adaptResolution(now);
   requestAnimationFrame(tick);
+}
+
+// north arrow + scale bar. North is +y in the campus frame, which is -z in the three.js scene. The arrow
+// turns with the view; the bar is true at the point in the middle of the screen (perspective makes the
+// scale differ elsewhere on the screen, so it follows the view's distance)
+const mapkit = { rose: $('northrose'), line: $('scaleline'), l1: $('scalelabel'), l2: $('scalelabel2'), key: '', ang: 999 };
+function niceLength(v) {
+  const p = Math.pow(10, Math.floor(Math.log10(v))), f = v / p;
+  return (f >= 5 ? 5 : f >= 2 ? 2 : 1) * p;
+}
+function updateMapKit() {
+  const e = camera.matrixWorld.elements;                      // columns 0 and 1: the camera's right and up
+  const ang = Math.round(Math.atan2(-e[2], -e[6]) * 1800 / Math.PI) / 10;   // degrees, 0.1 steps
+  if (ang !== mapkit.ang) { mapkit.ang = ang; mapkit.rose.style.transform = `rotate(${ang}deg)`; }
+  const dist = mode === 'fly' ? Math.max(1, camera.position.distanceTo(fly.target)) : 25;
+  const mpp = 2 * dist * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2) / innerHeight;   // metres per pixel
+  const m = niceLength(mpp * 110), px = Math.round(m / mpp);
+  const ft = m * 3.28084;
+  const mi = ft >= 5280 / 2;
+  const key = `${m}|${px}`;
+  if (key === mapkit.key) return;
+  mapkit.key = key;
+  mapkit.line.style.width = `${px}px`;
+  mapkit.l1.textContent = m >= 1000 ? `${m / 1000} km` : `${m} m`;
+  mapkit.l2.textContent = mi ? `${(ft / 5280).toFixed(ft / 5280 < 1 ? 2 : 1)} mi` : `${Math.round(ft)} ft`;
 }
 
 addEventListener('resize', () => {

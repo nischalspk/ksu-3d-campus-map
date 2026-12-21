@@ -114,6 +114,9 @@
   #info .chip { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: rgba(29, 138, 80, 0.55); border: 1px solid rgba(242, 194, 48, 0.55); }
   #info .body p { margin: 9px 0 0; font-size: 13.5px; line-height: 1.5; }
   #info .body ul { margin: 8px 0 0; padding-left: 18px; font-size: 13.5px; }
+  #info .photo { margin: 10px 0 0; }
+  #info .photo img { display: block; width: 100%; aspect-ratio: 346 / 205; object-fit: cover; border-radius: 8px; background: rgba(255, 255, 255, 0.08); }
+  #info .photo figcaption { margin-top: 4px; font-size: 10.5px; opacity: 0.55; }
   #info .empty { opacity: 0.7; font-style: italic; margin-top: 10px; }
   #info .actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
   #info .actions a { font-size: 13px; color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 7px; padding: 5px 10px;
@@ -121,6 +124,14 @@
   #info .actions a:hover { background: rgba(255, 255, 255, 0.16); }
   #info .src { margin-top: 10px; font-size: 11px; opacity: 0.6; }
   /* basemap selector, bottom right */
+  #mapkit { position: fixed; top: 56px; right: 12px; z-index: 2; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; pointer-events: none; }
+  #north { display: block; }
+  #northrose { transform-origin: 0 0; }
+  #scalebar { position: fixed; left: 50%; bottom: 44px; transform: translateX(-50%); z-index: 2; background: var(--panel); backdrop-filter: blur(8px); border: 1px solid var(--line); border-radius: 8px; padding: 5px 9px 6px;
+              font: 12px ui-monospace, Consolas, monospace; text-align: center; }
+  #scaleline { height: 7px; margin: 3px auto; border: 2px solid var(--ink); border-top: none; box-sizing: border-box; }
+  #scalebar div:first-child, #scalelabel2 { white-space: nowrap; }
+  #scalelabel2 { opacity: 0.75; }
   #basemap { position: fixed; right: 12px; bottom: 40px; z-index: 4; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
   #basemap-btn { display: flex; align-items: center; gap: 8px; padding: 5px 12px 5px 5px; background: var(--panel); backdrop-filter: blur(8px); }
   #basemap-btn img { width: 46px; height: 34px; object-fit: cover; border-radius: 5px; display: block; }
@@ -226,11 +237,21 @@
 
 <div id="help" class="panel"></div>
 <div id="stats" class="panel"></div>
+<div id="mapkit" aria-hidden="true">
+  <svg id="north" viewBox="-30 -30 60 60" width="56" height="56">
+    <circle r="27" fill="rgba(20,24,28,0.72)" stroke="rgba(255,255,255,0.28)"/>
+    <g id="northrose">
+      <path d="M0 -13 L6 11 L0 6 L-6 11 Z" fill="#e3b341" stroke="#f4f1ea" stroke-width="1" stroke-linejoin="round"/>
+      <text x="0" y="-16" text-anchor="middle" font-size="11" font-weight="700" fill="#f4f1ea" font-family="system-ui, Segoe UI, sans-serif">N</text>
+    </g>
+  </svg>
+  <div id="scalebar"><div id="scalelabel"></div><div id="scaleline"></div><div id="scalelabel2"></div></div>
+</div>
 <div id="credits"></div>
 <div id="walkhint"><span id="walkhinttext">Click to walk · Esc to stop</span></div>
 <div id="crosshair"></div>
 
 <!-- the ?v= stamp changes with each export (scripts/export_web.py), so browsers never run a stale copy -->
-<script type="module" src="./main.js?v=20261215-0217"></script>
+<script type="module" src="./main.js?v=20261221-1850"></script>
 </body>
 </html>

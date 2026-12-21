@@ -636,3 +636,14 @@ added card. The stadium's building tag reads "Alumni Stadium Complex" (`TAG_NAME
 - Roofs from the aerial photo are now a clean light grey-lilac (photoMaterial `official: true` in main.js), like the official map's roofs.
   Hand-built roofs keep the colours matched to the official map earlier.
 - Brick walls: make_brick_texture.py CLEAN = 0.5 pulls the photo towards its mean colour and weakens the relief, so the courses stay but the wall reads clean.
+
+## Official-map photos in the description boxes
+- `scripts/import_official_photos.py` crops the first gallery photo of 41 buildings and landmarks from screenshots of
+  map.kysu.edu (raw captures in `data/official/photos_raw/`) into `web/data/photos/*.jpg` and writes `web/data/photos.json`
+  (card name -> file). `openCard` in main.js shows the photo with the credit "Photo: Kentucky State University (map.kysu.edu)".
+- Places whose official page only has the "Photos coming soon" picture have no photo (Tennis Complex, Track, Goat Barn...).
+- The photos belong to KSU: get permission before reusing them beyond a class/portfolio presentation.
+
+## North arrow and scale bar
+- `#mapkit` (north arrow, top right) and `#scalebar` (bottom middle) in index.html; `updateMapKit()` in main.js turns the
+  arrow with the camera heading and picks a round scale length from the metres-per-pixel at the view target.
