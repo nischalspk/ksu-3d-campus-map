@@ -9,10 +9,11 @@ browser. It is built from public map, elevation and aerial data.
 **Live demo:** <https://nischalspk.github.io/ksu-3d-campus-map/>  
 **Video:** _add your link here_
 
-<!-- Add two or three screenshots here, for example:
-![Campus overview](docs/overview.jpg)
-![A walking route](docs/route.jpg)
--->
+![Campus overview with labelled buildings](docs/overview.jpg)
+
+![Close-up of Ann J. Hunter Hall](docs/hunter-hall.jpg)
+
+![A walking route from Hunter Hall to the Alumni Stadium Complex](docs/route.jpg)
 
 ## What you can do
 
