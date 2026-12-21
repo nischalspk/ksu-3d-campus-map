@@ -6,7 +6,7 @@ browser. It is built from public map, elevation and aerial data.
 > **Unofficial project.** This is not made or endorsed by Kentucky State University. Names, building
 > information and descriptions from the [official campus map](https://map.kysu.edu/?id=2152) belong to the university.
 
-**Live demo:** _add your link here_  
+**Live demo:** <https://nischalspk.github.io/ksu-3d-campus-map/>  
 **Video:** _add your link here_
 
 <!-- Add two or three screenshots here, for example:
