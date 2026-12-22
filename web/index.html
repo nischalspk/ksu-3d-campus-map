@@ -126,6 +126,8 @@
   /* basemap selector, bottom right */
   #mapkit { position: fixed; top: 56px; right: 12px; z-index: 2; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; pointer-events: none; }
   #north { display: block; }
+  /* an open description box takes the top right, so the arrow steps left of it (on phones the box sits at the bottom) */
+  @media (min-width: 761px) { body:has(#info.open) #mapkit { right: calc(min(380px, 100vw - 24px) + 20px); } }
   #northrose { transform-origin: 0 0; }
   #scalebar { position: fixed; left: 50%; bottom: 44px; transform: translateX(-50%); z-index: 2; background: var(--panel); backdrop-filter: blur(8px); border: 1px solid var(--line); border-radius: 8px; padding: 5px 9px 6px;
               font: 12px ui-monospace, Consolas, monospace; text-align: center; }
