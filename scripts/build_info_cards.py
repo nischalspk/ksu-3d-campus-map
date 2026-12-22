@@ -134,6 +134,7 @@ POS = {
     "Francis Marion Wood Welcome Center and Alumni House": (246.8, 109.3),  # the middle of the house
     "University Fountain": (69.9, 66.4),
     "Mary Evans Sias Pedestrian Walkway": (129.9, -80.8),       # the middle of the span over East Main Street
+    "Crosswalk Tunnel": (117.5, -89.8),                         # under East Main Street, ramp south / stair north
     "LexArts Horse Sculpture": (215.9, -141.6),
     "Campus Entrance": (-287.9, -210.8),
     "Thorobred Hall": (256.0, -126.0),

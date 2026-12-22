@@ -45,7 +45,7 @@ MATERIALS = ["wall", "roof", "glass", "asphalt", "sidewalk", "marking", "path", 
              "paint", "curb",
              "slate", "green",
              "gatebrick", "gateroad", "gatewalk", "mulch", "shrub", "bronze", "gold",
-             "gymwall", "gymroof", "gymtrim", "gymbrick", "win", "flagred", "flagblue", "flaggreen", "horse", "darkroof", "lawn", "teal", "brownroof", "graystone", "copper", "precast", "pebble", "metalroof", "film", "tileroof", "greenmetal", "barnred"]
+             "gymwall", "gymroof", "gymtrim", "gymbrick", "win", "flagred", "flagblue", "flaggreen", "horse", "darkroof", "lawn", "teal", "brownroof", "graystone", "copper", "precast", "pebble", "metalroof", "film", "tileroof", "greenmetal", "barnred", "pinkwall", "tunneldark"]
 M = {n: i for i, n in enumerate(MATERIALS)}
 
 ROAD_W = {"motorway": 14, "trunk": 13, "primary": 12, "secondary": 10, "tertiary": 8, "unclassified": 6,
@@ -364,6 +364,59 @@ def along(line, step):
     """Points about `step` apart along a line, both ends included."""
     n = max(1, round(line.length / step))
     return [line.interpolate(k / n, normalized=True).coords[0] for k in range(n + 1)]
+
+
+def add_crosswalk_tunnel(mesh, spec, ground):
+    """The Crosswalk Tunnel under East Main Street (opened 1952): the road already hides the tunnel itself, so
+    the two ends are built as the official map draws them: a walled, dark-floored ramp on the south side
+    and a walled stair on the north side, pale pink-cream concrete walls and a rail at the open end."""
+    gz = lambda x, y: float(ground.at([x], [y])[0])
+
+    def well(a, b, width, h_a, h_b, steps, cap=False):
+        """A walled trench from a (the tunnel mouth, walls h_a high) to b (the open end, walls h_b)."""
+        a, b = np.array(a, float), np.array(b, float)
+        L = np.linalg.norm(b - a)
+        u = (b - a) / L
+        n = np.array([-u[1], u[0]])
+        hw = width / 2
+        za, zb = gz(*a), gz(*b)
+        fa, fb = za + 0.06, zb + 0.06
+
+        def at(pt, off, z):
+            q = pt + n * off
+            return (q[0], q[1], z)
+
+        # dark floor (a ramp or the stair treads), then pale strips for the stair nosings
+        mesh.quad(*(mesh.vert(*c) for c in (at(a, -hw, fa), at(a, hw, fa), at(b, hw, fb), at(b, -hw, fb))), M["tunneldark"])
+        if steps:
+            for k in range(1, steps + 1):
+                t = k / (steps + 1)
+                q0, q1 = a + u * L * t, a + u * (L * t + 0.22)
+                zz = fa + (fb - fa) * t + 0.02
+                mesh.quad(*(mesh.vert(*c) for c in (at(q0, -hw, zz), at(q0, hw, zz), at(q1, hw, zz), at(q1, -hw, zz))), M["pinkwall"])
+        for s in (-1, 1):                               # side walls, 0.3 m thick, leaning with the slope
+            inner, outer = s * hw, s * (hw + 0.3)
+            ha, hb = za + h_a, zb + h_b
+            quad_facing(mesh, [at(a, inner, fa - 0.4), at(b, inner, fb - 0.4), at(b, inner, hb), at(a, inner, ha)], (-s * n[0], -s * n[1], 0), M["pinkwall"])
+            quad_facing(mesh, [at(a, outer, fa - 0.4), at(b, outer, fb - 0.4), at(b, outer, hb), at(a, outer, ha)], (s * n[0], s * n[1], 0), M["pinkwall"])
+            quad_facing(mesh, [at(a, inner, ha), at(b, inner, hb), at(b, outer, hb), at(a, outer, ha)], (0, 0, 1), M["pinkwall"])
+            quad_facing(mesh, [at(a, inner, fa - 0.4), at(a, outer, fa - 0.4), at(a, outer, ha), at(a, inner, ha)], (-u[0], -u[1], 0), M["pinkwall"])
+        if cap:                                         # a closed back wall at the stair's far end
+            hb = zb + h_b
+            quad_facing(mesh, [at(b, -hw, fb - 0.4), at(b, hw, fb - 0.4), at(b, hw, hb), at(b, -hw, hb)], (-u[0], -u[1], 0), M["pinkwall"])
+            quad_facing(mesh, [at(b, -hw, hb), at(b, hw, hb), at(b, hw, hb), at(b, -hw, hb)], (0, 0, 1), M["pinkwall"])
+        # the dark opening of the tunnel across the mouth
+        quad_facing(mesh, [at(a, -hw, fa), at(a, hw, fa), at(a, hw, za + h_a * 0.8), at(a, -hw, za + h_a * 0.8)], (u[0], u[1], 0), M["tunneldark"])
+        return a, b, u, n, hw, zb
+
+    r = spec["ramp"]
+    a, b, u, n, hw, zb = well(r["mouth"], r["end"], r["width_m"], r["wall_m"], 0.35, 0)
+    for off in np.linspace(-hw - 0.15, hw + 0.15, 5):
+        q = b + n * off
+        add_post(mesh, q[0], q[1], zb, zb + 1.0, 0.04, M["curb"], 6)
+    add_box(mesh, (*(b + n * (-hw - 0.15)), zb + 1.0), (*(b + n * (hw + 0.15)), zb + 1.0), 0.07, 0.07, M["curb"])
+    st = spec["stair"]
+    well(st["mouth"], st["end"], st["width_m"], st["wall_m"], 0.9, st["steps"], cap=True)
 
 
 def add_skywalk(mesh, spec, paths, buildings, road_lines, ground, width=3.2, room=3.0):
@@ -3086,6 +3139,8 @@ def main():
         paths = load(tag, "paths")
         mine = sw["walks"] + ["w817727242"]        # built by the skywalk, not as separate footbridge pieces
         add_skywalk(inner_mesh, sw, paths, blds, [g for g, p in load(tag, "roads") if p.get("tunnel") in (None, "no")], ground)
+    if (ct := extras.get("crosswalk_tunnel")):
+        add_crosswalk_tunnel(inner_mesh, ct, ground)
     if (gate := extras.get("gate")):
         add_gate(inner_mesh, gate, ground)
     if (qc := extras.get("quattro")):

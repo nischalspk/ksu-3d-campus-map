@@ -56,7 +56,7 @@ FLAT = {"glass": (0.06, 0.08, 0.11), "bridge": (0.45, 0.45, 0.44), "stone": (0.7
         "lawn": (0.085, 0.165, 0.038),
         "teal": (0.17, 0.33, 0.32),
         "brownroof": (0.15, 0.078, 0.062),
-        "graystone": (0.23, 0.215, 0.185), "copper": (0.19, 0.285, 0.29), "precast": (0.34, 0.235, 0.155), "pebble": (0.36, 0.27, 0.18), "metalroof": (0.2, 0.245, 0.275), "film": (0.62, 0.66, 0.72), "tileroof": (0.125, 0.052, 0.04), "greenmetal": (0.028, 0.11, 0.105), "barnred": (0.30, 0.045, 0.035)}   # crosswalk paint, curb stone faces
+        "graystone": (0.23, 0.215, 0.185), "copper": (0.19, 0.285, 0.29), "precast": (0.34, 0.235, 0.155), "pebble": (0.36, 0.27, 0.18), "metalroof": (0.2, 0.245, 0.275), "film": (0.62, 0.66, 0.72), "tileroof": (0.125, 0.052, 0.04), "greenmetal": (0.028, 0.11, 0.105), "barnred": (0.30, 0.045, 0.035), "pinkwall": (0.62, 0.52, 0.52), "tunneldark": (0.025, 0.025, 0.03)}   # crosswalk paint, curb stone faces
 ROOF_STEP = (0.56, 0.54, 0.50)   # steep roof faces (steps between lidar roof levels)
 CURB = (0.50, 0.49, 0.46)        # steep street faces
 STREET_MATS = {"asphalt", "sidewalk", "marking", "path"}

@@ -368,8 +368,11 @@
     "Usage sharply declined with the opening of the state of the art Mary Sias Pedestrian Walkway in 2019 which included an elevator for students and community members to use crossing the four lane road day and night."
    ],
    "place": null,
-   "near": "carl-m-hill-student-center-underwood-cafeteria",
-   "pos": null,
+   "near": null,
+   "pos": [
+    117.5,
+    -89.8
+   ],
    "url": "https://map.kysu.edu/?id=2152#!m/1012914"
   },
   {

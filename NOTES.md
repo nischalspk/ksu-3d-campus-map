@@ -647,3 +647,9 @@ added card. The stadium's building tag reads "Alumni Stadium Complex" (`TAG_NAME
 ## North arrow and scale bar
 - `#mapkit` (north arrow, top right) and `#scalebar` (bottom middle) in index.html; `updateMapKit()` in main.js turns the
   arrow with the camera heading and picks a round scale length from the metres-per-pixel at the view target.
+
+## Crosswalk Tunnel (under East Main Street)
+- `_extras.crosswalk_tunnel` in config/building_specs.json + `add_crosswalk_tunnel` in build_meshes.py: the road hides the tunnel,
+  so only its two ends are built as the official map draws them: a walled ramp (south, OSM w444871186 end) and a stair with a
+  back wall (north, steps w884001877). New materials `pinkwall`, `tunneldark` (MATERIALS, export_web.py, blender/build_scene.py).
+- The "Crosswalk Tunnel" card now has a map tag (POS in build_info_cards.py).
