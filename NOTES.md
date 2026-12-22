@@ -659,3 +659,15 @@ added card. The stadium's building tag reads "Alumni Stadium Complex" (`TAG_NAME
   `scripts/make_trail_pins.py` writes web/data/trail_pins.json from the 45 markers of the official map's Walking Trails category
   (read from its live marker positions through the page's `c3dMapInterface.getLatLngFromPoint`, then to local metres):
   32 Campus Trail, 12 Thorobred Trail, 1 Crosswalk Tunnel. A pin opens that trail's card. Pins sit under the menu panels (z-index 1).
+
+## Cars removed from the ground photo
+- `scripts/remove_vehicles.py` (run.ps1 step `vehicles`, after `summer`) cleans data/imagery/campus_summer.jpg inside the KSU boundary.
+  Parking lots and service drives (minus buildings, grass islands): everything that isn't bare asphalt (cars, shadows, stall lines)
+  is replaced. All other roads: only car-sized blobs (2.5-32 m2) are replaced, so lane lines, crosswalks and tree shadows stay.
+  A replaced pixel gets the smoothed colour of the bare asphalt around it (pavement brightness tracked campus-wide so tiles agree),
+  mid-scale brightness variation measured from that asphalt, and fine grain sampled from real asphalt pixels.
+  Light concrete plazas are skipped. The original is kept as campus_summer_raw.jpg (`--restore` puts it back); a rerun starts from it.
+  Not handled: vehicles on gravel/concrete yards (Motor Pool, farm), on grass, and light cars on light roads. Re-run export_web.py after.
+  Light concrete lots (Betty White, The Halls) get car-sized blobs replaced, never a full repaint, so stall lines and joints survive.
+  Lots missing from OpenStreetMap are listed in EXTRA_LOTS inside the script (local metres); add a polygon there for any lot still showing cars.
+  Known leftovers: white cars on light concrete, a few cars in shaded gravel lots, cars on grass.

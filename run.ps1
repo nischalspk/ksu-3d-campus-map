@@ -25,6 +25,7 @@ $Pipeline = @(
   @("buildings", "4  heights (lidar) + local meters",       { & $Py scripts/process_buildings.py --area bbox }),
   @("roofphoto", "9b roofs moved onto footprints in photo", { & $Py scripts/fix_roof_lean.py }),
   @("summer",    "8c sharp summer ground over campus",      { & $Py scripts/pansharpen_ground.py }),
+  @("vehicles",  "8d parked cars removed from the ground photo", { & $Py scripts/remove_vehicles.py }),
   @("check",     "5  check map",                           { & $Py scripts/check_map.py --area bbox }),
   @("meshes",    "6+9 meshes, roofs, landmarks",            { & $Py scripts/build_meshes.py --area bbox }),
   @("ground",    "7  flat-color ground texture",            { & $Py scripts/paint_ground.py --area bbox }),
