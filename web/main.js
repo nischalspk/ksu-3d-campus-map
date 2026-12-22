@@ -1040,6 +1040,50 @@ if (info) {
     labels.push({ p: { id: 'lm:' + c.name, name: c.name }, el, pos: b2t(x, y, c.z ?? groundZ(x, y) + 4), w: 0, h: 0, mini: true });
   }
 }
+
+// ---------- walking-trail pins (the official map's walking-figure markers) -----------------------------
+const trailLayer = document.createElement('div'); trailLayer.id = 'trailpins'; document.body.appendChild(trailLayer);
+const trailPins = [];
+let trailsOn = true;
+try { trailsOn = localStorage.getItem('ksu-map-trails') !== 'off'; } catch {}
+const PIN_SVG = '<svg viewBox="0 0 34 46" aria-hidden="true"><rect x="15.7" y="26" width="2.6" height="13" rx="1.3" fill="#f2c230"/><circle cx="17" cy="42" r="3.4" fill="#f2c230" stroke="#7a5a08" stroke-width=".8"/>'
+  + '<circle cx="17" cy="15" r="13.4" fill="#0f5a35" stroke="#f2c230" stroke-width="2.6"/><circle cx="17" cy="15" r="10.6" fill="none" stroke="#1d8a50" stroke-width="1.2"/>'
+  + '<g fill="#ffe07a" stroke="#ffe07a" stroke-linecap="round" stroke-linejoin="round" transform="translate(17 15.4) scale(.5) translate(-22 -21)">'
+  + '<circle cx="23.5" cy="7.5" r="4.9" stroke="none"/><path d="M18.5 14 L27 13.2 L28.4 24.5 L19.4 25.4Z" stroke-width="1.6"/>'
+  + '<path d="M12.2 15.6 Q12.8 13.4 18.2 13.6 L18.8 26 L13.4 26 Q10.4 21 12.2 15.6Z" stroke="none" fill="#f2c230"/>'
+  + '<path d="M26.5 15.8 L31.5 22 L36 20.6" fill="none" stroke-width="3.4"/><path d="M21.6 24.6 L17.6 33.6 L13.4 38.6" fill="none" stroke-width="4"/>'
+  + '<path d="M25 24.6 L28.2 31.4 L27.2 38.4" fill="none" stroke-width="4"/></g></svg>';
+function setTrails(on) {
+  trailsOn = on; trailLayer.style.display = on ? '' : 'none'; $('trails-toggle').classList.toggle('on', on);
+  try { localStorage.setItem('ksu-map-trails', on ? 'on' : 'off'); } catch {}
+}
+$('trails-toggle').onclick = () => setTrails(!trailsOn);
+try {
+  const pins = await (await fetch(dataUrl('trail_pins.json'))).json();
+  for (const t of pins) {
+    const card = info?.cards.find((c) => c.name === t.trail);
+    const el = document.createElement('button'); el.className = 'trailpin'; el.title = t.trail; el.innerHTML = PIN_SVG;
+    el.onclick = () => card && openCard(card);
+    trailLayer.appendChild(el);
+    trailPins.push({ el, pos: b2t(t.xy[0], t.xy[1], groundZ(t.xy[0], t.xy[1]) + 0.3) });
+  }
+} catch { /* no pins file */ }
+setTrails(trailsOn);
+function updateTrailPins() {
+  if (!trailsOn || !trailPins.length) return;
+  const W = innerWidth, H = innerHeight;
+  for (const P of trailPins) {
+    _proj.copy(P.pos);
+    if (isVector(basemap)) _proj.y = basemap === 'persp' ? 12 : 1;
+    const back = _view.copy(_proj).applyMatrix4(camera.matrixWorldInverse).z > -1;
+    const d = camera.position.distanceTo(P.pos);
+    _proj.project(camera);
+    if (back || Math.abs(_proj.x) > 1.1 || Math.abs(_proj.y) > 1.1 || d > 4500) { P.el.classList.add('hidden'); continue; }
+    const s = THREE.MathUtils.clamp(1.15 - d / 1600, 0.5, 1.1);
+    P.el.classList.remove('hidden');
+    P.el.style.transform = `translate(${(((_proj.x + 1) / 2) * W - 17).toFixed(1)}px, ${(((1 - _proj.y) / 2) * H - 46 * s).toFixed(1)}px) scale(${s.toFixed(3)})`;
+  }
+}
 if (info) {
   $('find').hidden = false;
   for (const k of info.categories) $('cats').appendChild(Object.assign(document.createElement('option'), { value: k, textContent: k }));
@@ -1645,6 +1689,7 @@ function tick(now) {
   updateBoundary();
   renderFrame();
   updateLabels();
+  updateTrailPins();
   updateMapKit();
   adaptResolution(now);
   requestAnimationFrame(tick);

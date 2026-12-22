@@ -653,3 +653,9 @@ added card. The stadium's building tag reads "Alumni Stadium Complex" (`TAG_NAME
   so only its two ends are built as the official map draws them: a walled ramp (south, OSM w444871186 end) and a stair with a
   back wall (north, steps w884001877). New materials `pinkwall`, `tunneldark` (MATERIALS, export_web.py, blender/build_scene.py).
 - The "Crosswalk Tunnel" card now has a map tag (POS in build_info_cards.py).
+
+## Walking Trails toggle
+- "Walking Trails" button in the Mode row (like Labels, remembered in localStorage `ksu-map-trails`) shows/hides footprint pins.
+  `scripts/make_trail_pins.py` writes web/data/trail_pins.json from the 45 markers of the official map's Walking Trails category
+  (read from its live marker positions through the page's `c3dMapInterface.getLatLngFromPoint`, then to local metres):
+  32 Campus Trail, 12 Thorobred Trail, 1 Crosswalk Tunnel. A pin opens that trail's card. Pins sit under the menu panels (z-index 1).
